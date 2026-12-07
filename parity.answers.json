@@ -1,0 +1,361 @@
+{
+  "crush-bench": {
+    "files": {
+      ".gitignore": {
+        "c7e6af1e581c": [
+          {
+            "why": "the workload is a crush project, whose record lands in .crush",
+            "verdict": "project",
+            "behavior": "ignoring the record crush writes for the workload"
+          }
+        ]
+      },
+      "LICENSE": {
+        "9bdbf9db694f": [
+          {
+            "why": "the bench ports the QuickChick register machine, whose MIT notice it must carry",
+            "verdict": "project",
+            "behavior": "the notices the repository carries"
+          }
+        ]
+      },
+      "README.md": {
+        "011b74fa686d": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a reader of the bench"
+          }
+        ],
+        "08142e041e9a": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a reader of the bench"
+          }
+        ],
+        "1bcc9ea128d7": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a reader of the bench"
+          }
+        ],
+        "5544aa5c2543": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a reader of the bench"
+          }
+        ],
+        "7af7630d33ce": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a reader of the bench"
+          }
+        ],
+        "831ddc93b6da": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a reader of the bench"
+          }
+        ],
+        "a64b3c131d80": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a reader of the bench"
+          }
+        ],
+        "b5f3cb868c32": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a reader of the bench"
+          }
+        ],
+        "c25291072e63": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a reader of the bench"
+          }
+        ],
+        "c429f9fcc82e": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a reader of the bench"
+          }
+        ],
+        "d064145da1ef": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a reader of the bench"
+          }
+        ],
+        "ea955c81a5d4": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a reader of the bench"
+          }
+        ],
+        "ebd7cc81241c": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a reader of the bench"
+          }
+        ],
+        "f8e7836b3057": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a reader of the bench"
+          }
+        ]
+      },
+      "package.json": {
+        "3de6764b9214": [
+          {
+            "why": "Jazzer.js is one of the strategies the bench compares",
+            "verdict": "project",
+            "behavior": "the strategies the bench can run"
+          }
+        ],
+        "89c1fca215bf": [
+          {
+            "why": "the bench runs its strategies in process, with fast-check for derived inputs, pure-rand for seeded draws and zod for settings",
+            "verdict": "project",
+            "behavior": "the strategies the bench can run"
+          }
+        ],
+        "df4b9fc0e488": [
+          {
+            "why": "the bench times crush-fuzz, not crush",
+            "verdict": "project",
+            "behavior": "the description npm and GitHub show"
+          }
+        ]
+      },
+      "pnpm-workspace.yaml": {
+        "b301d491257f": [
+          {
+            "why": "the workload is its own crush project, so crush asks only about the searched code",
+            "verdict": "project",
+            "behavior": "which code crush records in the bench"
+          }
+        ],
+        "dec341332d16": [
+          {
+            "why": "the workload installs a crush prerelease newer than the minimum release age allows",
+            "verdict": "project",
+            "behavior": "installing the crush the workload records with"
+          }
+        ]
+      },
+      "scripts/chart.ts": {
+        "1ece78c8fbfc": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "43c182904e45": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "4cf9d51cd752": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "55aafbfddeca": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "6e4764641ea7": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "75bee5ef0193": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "7b7e86b3fc7f": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "836ec483d18f": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "e0c9bf6de1e9": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "f3fee9683fdd": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "f45104b26cf1": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "fffde25e6066": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ]
+      },
+      "src/bench.ts": {
+        "252c54acee40": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "38e683480d70": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "6a31d93ed8ed": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "88589b38a86c": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "8ef0203cb1d6": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "abe20e7be241": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "eaa92c4012d5": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "ec1ed132ffab": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "ec4971d2aedb": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "fd0454035ac2": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ]
+      },
+      "src/results.ts": {
+        "3e66af315008": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ],
+        "ae4f21aeff87": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "what the bench measures and charts"
+          }
+        ]
+      },
+      "vite.config.ts": {
+        "87bc297d97ad": [
+          {
+            "why": "src/register stays line for line with its QuickChick source, so the format check leaves it out",
+            "verdict": "project",
+            "behavior": "which files the format check reads"
+          }
+        ],
+        "e7c89e87a7f8": [
+          {
+            "why": "the bench config opens a test block, which crush-bench lacks",
+            "verdict": "project",
+            "behavior": "the bench own tests"
+          }
+        ],
+        "fe9fc28c5b4e": [
+          {
+            "why": "the bench has its own codec tests, kept apart from the workload tests",
+            "verdict": "project",
+            "behavior": "the bench own tests"
+          }
+        ]
+      }
+    },
+    "patterns": {}
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 184" role="img" aria-label="crush-fuzz compared with other bug finders, IFC register machine. 3 seeds, 5 s each, 2026-12-07, Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz">
+<style>.label, .value, .title, .heading, .note { font: 13px ui-sans-serif, system-ui, sans-serif; fill: #6e7781 } .title { font-size: 14px; font-weight: 600 } .note { font-size: 10px } .value { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px } .heading { font-weight: 600; fill: #8c959f } .theirs { fill: #6e7781 } .ours { fill: #2f81f7 }</style>
+<text x="0" y="16" class="title">crush-fuzz compared with other bug finders, IFC register machine</text>
+<text x="0" y="32" class="label">3 seeds, 5 s each, 2026-12-07, Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz</text>
+<text x="0" y="44" class="note">Ranked by runs that found their bug; the capped mean counts a miss as the 5 s limit, so it sits beside the count; the search mean covers only runs that found it, the whole-run mean every run from spawn to exit.</text>
+<text x="0" y="68" class="heading">Runs that found their bug, out of every bug times 3 seeds (longer is better)</text>
+<text x="0" y="93" class="label">hand-written</text>
+<rect x="150" y="80" width="454.7" height="16" rx="3" class="theirs"/>
+<text x="1030" y="93" text-anchor="end" class="value">108/114, 36/38 bugs, capped 0.30 s; finds 0.04 s search, 0.30 s whole per run</text>
+<text x="0" y="117" class="label">FuzzChick+seeds</text>
+<rect x="150" y="104" width="181.1" height="16" rx="3" class="theirs"/>
+<text x="1030" y="117" text-anchor="end" class="value">43/114, 18/38 bugs, capped 3.44 s; finds 0.86 s search, 3.44 s whole per run</text>
+<text x="0" y="141" class="label">FuzzChick</text>
+<rect x="150" y="128" width="130.5" height="16" rx="3" class="theirs"/>
+<text x="1030" y="141" text-anchor="end" class="value">31/114, 15/38 bugs, capped 3.84 s; finds 0.73 s search, 3.84 s whole per run</text>
+<text x="0" y="165" class="label">pure random</text>
+<rect x="150" y="152" width="2.0" height="16" rx="3" class="theirs"/>
+<text x="1030" y="165" text-anchor="end" class="value">0/114, 0/38 bugs, capped 5.00 s; finds - search, 5.00 s whole per run</text>
+</svg>

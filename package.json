@@ -1,0 +1,27 @@
+{
+  "name": "crush-fuzz-bench",
+  "version": "1.0.0",
+  "description": "Times crush-fuzz against other bug finders on the register machine noninterference benchmark",
+  "scripts": {
+    "bench": "node src/bench.ts",
+    "check": "vp check",
+    "typecheck": "tsc",
+    "lint": "vp lint --deny-warnings --report-unused-disable-directives",
+    "chart": "node scripts/chart.ts"
+  },
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.21.0",
+  "license": "MIT",
+  "dependencies": {
+    "fast-check": "^4.11.0",
+    "pure-rand": "^8.4.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@jazzer.js/core": "^4.0.0",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vite-plus": "catalog:"
+  }
+}

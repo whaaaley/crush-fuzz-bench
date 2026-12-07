@@ -1,0 +1,18 @@
+{
+  "name": "crush-fuzz-bench-workload",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vp test --run",
+    "record": "vp test --run --mode record --project record --reporter @whaaaley/crush/reporter",
+    "record:related": "vp test related --run --mode record --project record --reporter @whaaaley/crush/reporter",
+    "judge": "vp test --run --mode judge --project judge --reporter @whaaaley/crush/reporter",
+    "judge:related": "vp test related --run --mode judge --project judge --reporter @whaaaley/crush/reporter",
+    "questions": "vp test --run --mode questions --project questions --reporter default --reporter @whaaaley/crush/hints",
+    "questions:related": "vp test related --run --mode questions --project questions --reporter default --reporter @whaaaley/crush/hints"
+  },
+  "devDependencies": {
+    "@whaaaley/crush": "0.3.0-next.11",
+    "vite-plus": "catalog:"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "parity": {
+    "crush-bench": {
+      "reference": "../crush-bench",
+      "swaps": [{ "from": "crush-bench", "to": "crush-fuzz-bench" }],
+      "include": ["scripts/**", "LICENSE", ".gitignore", "AGENTS.md", "CLAUDE.md", "README.md", "vite.config.ts", "tsconfig*.json", "package.json", "pnpm-workspace.yaml", "src/bench.ts", "src/results.ts"],
+      "exclude": ["tools.config.json", "parity.answers.json", "pnpm-lock.yaml", "results.json", "results.svg"],
+      "secrets": [".env", ".env.*", ".dev.vars", ".dev.vars.*", "!*.example"]
+    }
+  }
+}
