@@ -21,6 +21,14 @@ vp run chart
 `BENCH_WORKLOAD=discount` runs the second workload instead of the register machine, as `BENCH_WORKLOAD=discount vp run bench`.
 The chart in this README is 3 seeds at 5 seconds, so each strategy's run fits one sitting.
 
+## Takeaways
+
+- The paper's hand-written generator finds nearly every register machine bug, and no general search comes close, since it builds indistinguishable pairs by construction.
+- FuzzChick, with or without the seeds, finds about twice the register machine bugs crush-fuzz does, so coverage-guided mutation of whole states still leads crush-fuzz's field edits there.
+- crush-fuzz finds about as many register machine bugs as Jazzer.js from the seeds.
+- Pure random and Jazzer.js from an empty corpus find no bug on either workload.
+- On the discount workload every seeded strategy finds the bug in every run, crush-fuzz within milliseconds, while Jazzer.js from the seeds takes far longer and FuzzChick without them misses a run.
+
 ## Workload
 
 `workload/` is the code every strategy searches, a crush project of its own.
@@ -39,7 +47,7 @@ Its rows sit in `results.json` beside the register machine's, and the chart draw
 
 ## Strategies
 
-- **pure random:** two states generated apart under one observer.
+- **pure random:** two states generated apart under one observer; it found no bug in any run, so the bench no longer runs it and records each of its rows as a miss at the limit.
 - **hand-written:** the paper's hand-tuned generator, which builds an indistinguishable pair by construction.
 - **FuzzChick:** coverage-guided mutation of kept inputs, as Lampropoulos et al.'s FuzzChick does.
 - **Jazzer.js** and **Jazzer.js+seeds:** libFuzzer bytes decoded into a variation by `src/strategies/codec.ts`, from an empty corpus or from the seeds.

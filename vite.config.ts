@@ -5,7 +5,7 @@ export default defineConfig({
     printWidth: 240,
     semi: false,
     singleQuote: true,
-    ignorePatterns: ['package.json', 'pnpm-lock.yaml', 'results.json', 'src/register/**'],
+    ignorePatterns: ['package.json', 'pnpm-lock.yaml', 'results.json', 'runs/**', 'src/register/**'],
   },
   lint: {
     plugins: ['typescript', 'unicorn', 'oxc'],

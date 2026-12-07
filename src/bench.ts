@@ -47,6 +47,9 @@ const benches: Record<typeof workload, Bench> = {
 const bench = benches[workload]
 
 // Each strategy is built only when chosen, since Jazzer's build and crush-fuzz's install and record are setup of their own.
+// Pure random found no bug in any run and spends the whole limit on each, so it is not run and each of its rows records a miss at the limit.
+const assumedZero: ReadonlySet<string> = new Set(['pure random'])
+
 const strategies: Record<string, { build: () => Run; isSeeded: boolean }> = {
   'pure random': { build: () => inProcess(workload, 'pure random'), isSeeded: false },
   'hand-written': { build: () => inProcess(workload, 'hand-written'), isSeeded: false },
@@ -79,6 +82,14 @@ const checked = ({ found }: Ran, bug: number): Found => {
 
 const rows: Row[] = []
 for (const [strategy, { build, isSeeded }] of chosen) {
+  if (assumedZero.has(strategy)) {
+    const searchMs = Array.from({ length: settings.BENCH_RUNS }, () => null)
+    const wholeMs = Array.from({ length: settings.BENCH_RUNS }, () => limitMs)
+    for (const bug of chosenBugs) rows.push({ workload, bug: bench.names[bug] ?? String(bug), strategy, revealed: false, found: 0, runs: settings.BENCH_RUNS, cappedMeanMs: null, searchMs, wholeMs })
+    console.log(`${strategy.padEnd(16)} assumed to find nothing, not run`)
+    continue
+  }
+
   const run = build()
   // A counterexample on the correct rules would measure a hole in the property rather than a bug.
   if (run(-1, 1, 2000).found) throw new Error(`${strategy} failed the correct code`)

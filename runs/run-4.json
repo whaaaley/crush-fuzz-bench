@@ -1,0 +1,758 @@
+{
+  "date": "2026-12-07",
+  "node": "v26.7.0",
+  "cpu": "Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz",
+  "versions": {
+    "bench": "078521516866",
+    "crush-fuzz": "fa92dcbcb52e",
+    "@whaaaley/crush": "0.3.0-next.11",
+    "vite-plus": "1.7.0",
+    "@jazzer.js/core": "4.0.0",
+    "fast-check": "4.11.0"
+  },
+  "runs": 3,
+  "limitMs": 5000,
+  "rows": [
+    {
+      "workload": "discount",
+      "bug": "discount#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 3,
+      "runs": 3,
+      "cappedMeanMs": 3,
+      "searchMs": [
+        4,
+        3,
+        3
+      ],
+      "wholeMs": [
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "ALLOC#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "ALLOC#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 1,
+      "runs": 3,
+      "cappedMeanMs": 4989,
+      "searchMs": [
+        null,
+        4967,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        4967,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#2",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BINOP#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BINOP#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BNZ#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BNZ#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#2",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 1,
+      "runs": 3,
+      "cappedMeanMs": 4791,
+      "searchMs": [
+        null,
+        null,
+        4372
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        4372
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#3",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 2,
+      "runs": 3,
+      "cappedMeanMs": 4831,
+      "searchMs": [
+        4662,
+        null,
+        4831
+      ],
+      "wholeMs": [
+        4662,
+        5000,
+        4831
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "JUMP#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "JUMP#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 1,
+      "runs": 3,
+      "cappedMeanMs": 4704,
+      "searchMs": [
+        null,
+        null,
+        4112
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        4112
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#2",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MLAB#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MOV#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 2,
+      "runs": 3,
+      "cappedMeanMs": 4527,
+      "searchMs": [
+        3639,
+        4943,
+        null
+      ],
+      "wholeMs": [
+        3639,
+        4943,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MSIZE#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MSIZE#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "NOOP#0",
+      "strategy": "crush-fuzz",
+      "revealed": true,
+      "found": 3,
+      "runs": 3,
+      "cappedMeanMs": 0,
+      "searchMs": [
+        0,
+        0,
+        0
+      ],
+      "wholeMs": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PGETOFF#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PSETOFF#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PSETOFF#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#1",
+      "strategy": "crush-fuzz",
+      "revealed": true,
+      "found": 3,
+      "runs": 3,
+      "cappedMeanMs": 0,
+      "searchMs": [
+        0,
+        0,
+        0
+      ],
+      "wholeMs": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#2",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#2",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#3",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#4",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#2",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#3",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 3,
+      "cappedMeanMs": null,
+      "searchMs": [
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5000,
+        5000,
+        5000
+      ]
+    }
+  ]
+}
