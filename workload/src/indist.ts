@@ -1,6 +1,6 @@
 // Indistinguishability over register machine states and the single-step noninterference property, ported from QuickChick/TestingNoninterference's register/ (MIT), Indist.hs and SSNI.hs.
 
-import { type Atom, type Block, type Frame, type Memory, type PcAtom, type StackFrame, type State, frameAt, present, sameValue, step, take } from './machine.ts'
+import { type Atom, type Block, type Frame, type Memory, type PcAtom, type StackFrame, type State, frameAt, present, sameValue, step, take, taken } from './machine.ts'
 import { type Label, type Table, flowsTo, labelsBelow } from './rules.ts'
 
 const sameList = <T>(a: T[], b: T[], same: (x: T, y: T) => boolean): boolean => take('list length', a.length === b.length) && a.every((x, i) => same(x, b[i] as T))
@@ -82,6 +82,8 @@ export type Verdict = 'passed' | 'discarded' | 'failed'
 
 // SSNI.hs's single-step noninterference over one variation: its three unwinding conditions, discarding a pair that is not indistinguishable or whose step fails.
 export const ssni = (table: Table, { obs, a, b }: Variation): Verdict => {
+  // Each check records only its own decisions, so a search calling it in one process does not grow the list without bound.
+  taken.length = 0
   if (take('ssni well formed', !wellFormed(a) || !wellFormed(b))) return 'discarded'
   if (take('ssni indist', !indist(obs, a, b))) return 'discarded'
   const a2 = step(table, a)

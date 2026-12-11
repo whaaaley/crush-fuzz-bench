@@ -91,5 +91,12 @@ describe('All Discount Tests', () => {
     it('fails a discount past 20', { meta: { steps: 6 } }, () => {
       expect(discountHolds({ total: 100, tier: 'gold', items: [1, 2, 3, 4] }, true)).toBe('failed')
     })
+
+    it('records only its own decisions, dropping those of an earlier check', { meta: { steps: 3 } }, () => {
+      taken.push('earlier check:true')
+      discountHolds({ total: 1, tier: 'bronze', items: [] }, true)
+
+      expect(taken).not.toContain('earlier check:true')
+    })
   })
 })

@@ -433,6 +433,13 @@ describe('All Indistinguishability Tests', () => {
         expect(taken).toContain('ssni first steps:false')
       })
 
+      it('records only its own decisions, dropping those of an earlier check', { meta: { steps: 362 } }, () => {
+        taken.push('earlier check:true')
+        ssni(defaultTable, { obs: 'L', a: state({ imem: [halt] }), b: state({ imem: [halt] }) })
+
+        expect(taken).not.toContain('earlier check:true')
+      })
+
       it('records the second public run stopping', { meta: { steps: 436 } }, () => {
         const imem: Instr[] = [{ op: 'Alloc', r1: 0, r2: 1, r3: 2 }, halt]
         taken.length = 0

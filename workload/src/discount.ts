@@ -1,7 +1,7 @@
 // The one-decision-chain target of temper-proofs' explore spike, a discount in percent behind four nested decisions.
 
 import type { Verdict } from './indist.ts'
-import { take } from './machine.ts'
+import { take, taken } from './machine.ts'
 
 export type Order = { total: number; tier: string; items: number[] }
 
@@ -22,4 +22,8 @@ export const discountOf = (order: Order, isPlanted: boolean): number => {
 }
 
 // The property: no discount passes 20.
-export const discountHolds = (order: Order, isPlanted: boolean): Verdict => (discountOf(order, isPlanted) <= 20 ? 'passed' : 'failed')
+export const discountHolds = (order: Order, isPlanted: boolean): Verdict => {
+  // Each check records only its own decisions, so a search calling it in one process does not grow the list without bound.
+  taken.length = 0
+  return discountOf(order, isPlanted) <= 20 ? 'passed' : 'failed'
+}
