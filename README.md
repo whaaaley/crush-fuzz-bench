@@ -26,17 +26,17 @@ These environment variables change what a run covers:
 - `BENCH_WORKLOAD=discount`: the second workload instead of the register machine, as [Workload](#workload) describes.
 
 A run replaces only its own rows in `results.json` and keeps the rest, as long as its runs, limit, machine and versions match the file's, which [Measures](#measures) details; so strategies can be run one at a time with `BENCH_STRATEGY`.
-The chart in this README comes from 3 runs per bug at 5 seconds each, so every strategy's run fits in one sitting.
+The chart in this README comes from 5 runs per bug at 10 seconds each, the defaults, run one strategy at a time.
 
 ## Takeaways
 
 These follow from `results.json`, which the chart draws:
 
 - The paper's hand-written generator finds nearly every register machine bug, far more than any general search, since it builds indistinguishable pairs by construction.
-- FuzzChick, with or without the seeds, finds about twice as many register machine bugs as crush-fuzz, so mutating whole states still beats crush-fuzz's field-by-field edits on that machine.
-- crush-fuzz finds about as many register machine bugs as Jazzer.js started from the seeds.
-- Jazzer.js from an empty corpus finds no bug on either workload, and pure random is recorded as finding none, as [Strategies](#strategies) explains.
-- On the discount workload every strategy started from the seeds finds the bug in every run, crush-fuzz within milliseconds, while Jazzer.js from the seeds takes far longer and FuzzChick without the seeds misses one run.
+- FuzzChick, with or without the seeds, finds a register machine bug in two to three times as many runs as crush-fuzz, so mutating whole states still beats crush-fuzz's field-by-field edits on that machine.
+- crush-fuzz finds a few more register machine bugs than Jazzer.js started from the seeds, though fewer of its runs find one.
+- Jazzer.js from an empty corpus finds no register machine bug, and pure random is recorded as finding none, as [Strategies](#strategies) explains.
+- On the discount workload every strategy started from the seeds finds the bug in every run, crush-fuzz within milliseconds, while Jazzer.js from the seeds takes over a second, FuzzChick without the seeds misses one run, and Jazzer.js from an empty corpus finds it in only two.
 
 ## Workload
 

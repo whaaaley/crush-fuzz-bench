@@ -20,60 +20,109 @@
         ]
       },
       "README.md": {
-        "011b74fa686d": [
+        "19e5bb700453": [
           {
             "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
             "verdict": "project",
-            "behavior": "what the README tells a reader of the bench"
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
           }
         ],
-        "08142e041e9a": [
+        "1ff3b8a92a11": [
           {
             "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
             "verdict": "project",
-            "behavior": "what the README tells a reader of the bench"
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
           }
         ],
-        "1bcc9ea128d7": [
+        "24cab23c8ef9": [
           {
             "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
             "verdict": "project",
-            "behavior": "what the README tells a reader of the bench"
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
           }
         ],
-        "5544aa5c2543": [
+        "257f70e9d2cf": [
           {
             "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
             "verdict": "project",
-            "behavior": "what the README tells a reader of the bench"
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
           }
         ],
-        "7af7630d33ce": [
+        "350006727691": [
           {
             "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
             "verdict": "project",
-            "behavior": "what the README tells a reader of the bench"
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
           }
         ],
-        "831ddc93b6da": [
+        "3f423132899a": [
           {
             "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
             "verdict": "project",
-            "behavior": "what the README tells a reader of the bench"
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
           }
         ],
-        "a64b3c131d80": [
+        "3fa613ea885f": [
           {
             "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
             "verdict": "project",
-            "behavior": "what the README tells a reader of the bench"
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
           }
         ],
-        "b5f3cb868c32": [
+        "43973daa25a3": [
           {
             "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
             "verdict": "project",
-            "behavior": "what the README tells a reader of the bench"
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
+          }
+        ],
+        "67ae51a707ac": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
+          }
+        ],
+        "6d46ba81db12": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
+          }
+        ],
+        "7f6d5f1ae2b3": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
+          }
+        ],
+        "88e31c583bab": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
+          }
+        ],
+        "9bc07e7cdb2a": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
+          }
+        ],
+        "acf1ec789bc1": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
+          }
+        ],
+        "b9e36f7a344e": [
+          {
+            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
           }
         ],
         "c25291072e63": [
@@ -83,39 +132,32 @@
             "behavior": "what the README tells a reader of the bench"
           }
         ],
-        "c429f9fcc82e": [
+        "ce7e65d6a5bd": [
           {
             "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
             "verdict": "project",
-            "behavior": "what the README tells a reader of the bench"
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
           }
         ],
-        "d064145da1ef": [
+        "d4d7f7548af3": [
           {
             "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
             "verdict": "project",
-            "behavior": "what the README tells a reader of the bench"
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
           }
         ],
-        "ea955c81a5d4": [
+        "e583e6db103c": [
           {
             "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
             "verdict": "project",
-            "behavior": "what the README tells a reader of the bench"
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
           }
         ],
-        "ebd7cc81241c": [
+        "ff285fcf3201": [
           {
             "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
             "verdict": "project",
-            "behavior": "what the README tells a reader of the bench"
-          }
-        ],
-        "f8e7836b3057": [
-          {
-            "why": "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects",
-            "verdict": "project",
-            "behavior": "what the README tells a reader of the bench"
+            "behavior": "what the README tells a crush-fuzz-bench user and contributor"
           }
         ]
       },
@@ -159,13 +201,6 @@
         ]
       },
       "scripts/chart.ts": {
-        "1ece78c8fbfc": [
-          {
-            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
-            "verdict": "project",
-            "behavior": "what the bench measures and charts"
-          }
-        ],
         "43c182904e45": [
           {
             "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
@@ -180,21 +215,7 @@
             "behavior": "what the bench measures and charts"
           }
         ],
-        "55aafbfddeca": [
-          {
-            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
-            "verdict": "project",
-            "behavior": "what the bench measures and charts"
-          }
-        ],
         "6e4764641ea7": [
-          {
-            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
-            "verdict": "project",
-            "behavior": "what the bench measures and charts"
-          }
-        ],
-        "75bee5ef0193": [
           {
             "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
             "verdict": "project",
@@ -208,11 +229,32 @@
             "behavior": "what the bench measures and charts"
           }
         ],
-        "836ec483d18f": [
+        "92be9e42e464": [
           {
             "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
             "verdict": "project",
-            "behavior": "what the bench measures and charts"
+            "behavior": "how the bench runs bug finders and charts their finds"
+          }
+        ],
+        "aca0b25215c4": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "how the bench runs bug finders and charts their finds"
+          }
+        ],
+        "be0b8ddf217d": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "how the bench runs bug finders and charts their finds"
+          }
+        ],
+        "ca9b9fc4d5ff": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "how the bench runs bug finders and charts their finds"
           }
         ],
         "e0c9bf6de1e9": [
@@ -245,67 +287,102 @@
         ]
       },
       "src/bench.ts": {
-        "252c54acee40": [
+        "0081451ad145": [
           {
             "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
             "verdict": "project",
-            "behavior": "what the bench measures and charts"
+            "behavior": "how the bench runs bug finders and charts their finds"
           }
         ],
-        "38e683480d70": [
+        "14da77ca4a71": [
           {
             "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
             "verdict": "project",
-            "behavior": "what the bench measures and charts"
+            "behavior": "how the bench runs bug finders and charts their finds"
           }
         ],
-        "6a31d93ed8ed": [
+        "32265063439d": [
           {
             "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
             "verdict": "project",
-            "behavior": "what the bench measures and charts"
+            "behavior": "how the bench runs bug finders and charts their finds"
           }
         ],
-        "88589b38a86c": [
+        "3787eb09001b": [
           {
             "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
             "verdict": "project",
-            "behavior": "what the bench measures and charts"
+            "behavior": "how the bench runs bug finders and charts their finds"
           }
         ],
-        "8ef0203cb1d6": [
+        "4aaa91f6a76d": [
           {
             "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
             "verdict": "project",
-            "behavior": "what the bench measures and charts"
+            "behavior": "how the bench runs bug finders and charts their finds"
           }
         ],
-        "abe20e7be241": [
+        "5660ff007e02": [
           {
             "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
             "verdict": "project",
-            "behavior": "what the bench measures and charts"
+            "behavior": "how the bench runs bug finders and charts their finds"
           }
         ],
-        "eaa92c4012d5": [
+        "56fc18af0b39": [
           {
             "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
             "verdict": "project",
-            "behavior": "what the bench measures and charts"
+            "behavior": "how the bench runs bug finders and charts their finds"
           }
         ],
-        "ec1ed132ffab": [
+        "78f62e8ee433": [
           {
             "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
             "verdict": "project",
-            "behavior": "what the bench measures and charts"
+            "behavior": "how the bench runs bug finders and charts their finds"
           }
         ],
-        "ec4971d2aedb": [
+        "8253815564ce": [
           {
             "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
             "verdict": "project",
-            "behavior": "what the bench measures and charts"
+            "behavior": "how the bench runs bug finders and charts their finds"
+          }
+        ],
+        "9519318399ae": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "how the bench runs bug finders and charts their finds"
+          }
+        ],
+        "a2e08f36d945": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "how the bench runs bug finders and charts their finds"
+          }
+        ],
+        "a4e89115c43c": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "how the bench runs bug finders and charts their finds"
+          }
+        ],
+        "b6be286a70e0": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "how the bench runs bug finders and charts their finds"
+          }
+        ],
+        "fa68051979c6": [
+          {
+            "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
+            "verdict": "project",
+            "behavior": "how the bench runs bug finders and charts their finds"
           }
         ],
         "fd0454035ac2": [
@@ -317,11 +394,11 @@
         ]
       },
       "src/results.ts": {
-        "3e66af315008": [
+        "02cd895d4e92": [
           {
             "why": "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools",
             "verdict": "project",
-            "behavior": "what the bench measures and charts"
+            "behavior": "how the bench runs bug finders and charts their finds"
           }
         ],
         "ae4f21aeff87": [
@@ -332,19 +409,21 @@
           }
         ]
       },
+      "tsconfig.json": {
+        "3fcadf4a9692": [
+          {
+            "why": "src/strategies/crush-fuzz.config.ts is copied into a fresh workload that installs crush-fuzz, so this checkout cannot type-check it",
+            "verdict": "project",
+            "behavior": "which files the type check covers"
+          }
+        ]
+      },
       "vite.config.ts": {
-        "87bc297d97ad": [
+        "89c685f7764c": [
           {
             "why": "src/register stays line for line with its QuickChick source, so the format check leaves it out",
             "verdict": "project",
-            "behavior": "which files the format check reads"
-          }
-        ],
-        "e7c89e87a7f8": [
-          {
-            "why": "the bench config opens a test block, which crush-bench lacks",
-            "verdict": "project",
-            "behavior": "the bench own tests"
+            "behavior": "which files the format check covers"
           }
         ],
         "fe9fc28c5b4e": [
