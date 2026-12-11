@@ -6,6 +6,7 @@ import { type Order, discountHolds } from '../workload/src/discount.ts'
 import { type Variation, ssni } from '../workload/src/indist.ts'
 import { cases } from '../workload/src/holds.cases.ts'
 import { bugsOf, defaultTable } from '../workload/src/rules.ts'
+import { cappedMeanOf } from './measures.ts'
 import type { Results, Row } from './results.ts'
 import { crushFuzzOf } from './strategies/crush-fuzz.ts'
 import { inProcess } from './strategies/in-process.ts'
@@ -85,7 +86,7 @@ for (const [strategy, { build, isSeeded }] of chosen) {
   if (assumedZero.has(strategy)) {
     const searchMs = Array.from({ length: settings.BENCH_RUNS }, () => null)
     const wholeMs = Array.from({ length: settings.BENCH_RUNS }, () => limitMs)
-    for (const bug of chosenBugs) rows.push({ workload, bug: bench.names[bug] ?? String(bug), strategy, revealed: false, found: 0, runs: settings.BENCH_RUNS, cappedMeanMs: null, searchMs, wholeMs })
+    for (const bug of chosenBugs) rows.push({ workload, bug: bench.names[bug] ?? String(bug), strategy, revealed: false, found: 0, runs: settings.BENCH_RUNS, cappedMeanMs: limitMs, searchMs, wholeMs })
     console.log(`${strategy.padEnd(16)} assumed to find nothing, not run`)
     continue
   }
@@ -108,9 +109,9 @@ for (const [strategy, { build, isSeeded }] of chosen) {
     })
     const wholeMs = ran.map((each) => Math.round(each.wholeMs))
     const count = searchMs.filter((each) => each !== null).length
-    const cappedMeanMs = count ? Math.round(searchMs.reduce<number>((sum, each) => sum + (each ?? limitMs), 0) / settings.BENCH_RUNS) : null
+    const cappedMeanMs = Math.round(cappedMeanOf(searchMs, limitMs))
     rows.push({ workload, bug: name, strategy, revealed: false, found: count, runs: settings.BENCH_RUNS, cappedMeanMs, searchMs, wholeMs })
-    console.log(`${strategy.padEnd(16)} ${name.padEnd(12)} found ${count}/${settings.BENCH_RUNS}  capped mean ${cappedMeanMs ?? '-'} ms`)
+    console.log(`${strategy.padEnd(16)} ${name.padEnd(12)} found ${count}/${settings.BENCH_RUNS}  capped mean ${cappedMeanMs} ms`)
   }
 }
 

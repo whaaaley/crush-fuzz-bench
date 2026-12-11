@@ -1,4 +1,5 @@
 import { readFileSync, writeFileSync } from 'node:fs'
+import { cappedMeanOf } from '../src/measures.ts'
 import type { Results } from '../src/results.ts'
 
 const results: Results = JSON.parse(readFileSync(new URL('../results.json', import.meta.url), 'utf8'))
@@ -25,7 +26,7 @@ const totals: Total[] = [...Map.groupBy(registerRows, ({ strategy }) => strategy
     runs: times.length,
     bugs: rows.length,
     foundBugs: rows.filter(({ found }) => found > 0).length,
-    cappedMeanMs: times.reduce<number>((sum, ms) => sum + (ms ?? results.limitMs), 0) / times.length,
+    cappedMeanMs: cappedMeanOf(times, results.limitMs),
     searchMeanMs: foundTimes.length ? foundTimes.reduce((sum, ms) => sum + ms, 0) / foundTimes.length : null,
     wholeMeanMs: wholeTimes.length ? wholeTimes.reduce((sum, ms) => sum + ms, 0) / wholeTimes.length : null,
   }
