@@ -2,7 +2,10 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { cappedMeanOf } from '../src/measures.ts'
 import type { Results } from '../src/results.ts'
 
-const results: Results = JSON.parse(readFileSync(new URL('../results.json', import.meta.url), 'utf8'))
+const isResults = (value: unknown): value is Results => typeof value === 'object' && value !== null && 'rows' in value && Array.isArray(value.rows)
+
+const results: unknown = JSON.parse(readFileSync(new URL('../results.json', import.meta.url), 'utf8'))
+if (!isResults(results)) throw new Error('results.json holds no rows, so run the benchmark first.')
 
 const labelWidth = 150
 const barWidth = 480
