@@ -1,11 +1,31 @@
 import { readFileSync, writeFileSync } from 'node:fs'
+import { z } from 'zod'
 import { cappedMeanOf } from '../src/measures.ts'
-import type { Results } from '../src/results.ts'
+import type { Results, Row } from '../src/results.ts'
 
-const isResults = (value: unknown): value is Results => typeof value === 'object' && value !== null && 'rows' in value && Array.isArray(value.rows)
+const rowInput: z.ZodType<Row> = z.object({
+  workload: z.string(),
+  bug: z.string(),
+  strategy: z.string(),
+  revealed: z.boolean(),
+  found: z.number(),
+  runs: z.number(),
+  cappedMeanMs: z.number(),
+  searchMs: z.array(z.number().nullable()),
+  wholeMs: z.array(z.number()),
+})
 
-const results: unknown = JSON.parse(readFileSync(new URL('../results.json', import.meta.url), 'utf8'))
-if (!isResults(results)) throw new Error('results.json holds no rows, so run the benchmark first.')
+const resultsInput: z.ZodType<Results> = z.object({
+  date: z.string(),
+  node: z.string(),
+  cpu: z.string(),
+  versions: z.record(z.string(), z.string()),
+  runs: z.number(),
+  limitMs: z.number(),
+  rows: z.array(rowInput),
+})
+
+const results = resultsInput.parse(JSON.parse(readFileSync(new URL('../results.json', import.meta.url), 'utf8')))
 
 const labelWidth = 150
 const barWidth = 480
