@@ -1,12 +1,19 @@
 # crush-fuzz-bench
 
-crush-fuzz-bench measures how often [crush-fuzz](https://github.com/whaaaley/crush-fuzz) finds a planted bug within a time limit, beside other bug finders given the same limit.
+**How often crush-fuzz finds a planted bug in time, beside other bug finders with the same limit.**
+
+A bug finder tries many inputs on a program until one breaks a rule that should always hold.
+[Crush-fuzz](https://github.com/whaaaley/crush-fuzz) is one, and this benchmark gives it and the others the same bugs and the same time.
 Its main workload is the information-flow control (IFC) register machine from Hritcu et al., "Testing Noninterference, Quickly", with 38 planted bugs, and the chart shows, for each bug finder, how many of its runs over all those bugs found their bug.
-The benchmark is `src/bench.ts`, each bug finder is a file in `src/strategies/`, and [Run it](#run-it) shows how to run it.
 
 <img src="results.svg" width="100%" alt="Runs that found their bug per strategy, IFC register machine">
 
-## Run it
+## Background
+
+The benchmark is `src/bench.ts`, and each bug finder is a file in `src/strategies/`.
+[Workload](#workload) describes the planted bugs, and [Measures](#measures) says what counts as finding one.
+
+## Usage
 
 You need Node, Vite+ (`vp`), pnpm and GNU `timeout`, which the crush-fuzz and Jazzer.js runners call directly.
 The benchmark runs every search on one machine, one after another, so leave the machine otherwise idle while it runs.
@@ -34,7 +41,7 @@ These follow from `results.json`, which the chart draws:
 
 - The paper's hand-written generator finds nearly every register machine bug, far more than any general search, since it builds indistinguishable pairs by construction.
 - FuzzChick, with or without the seeds, finds a register machine bug in two to three times as many runs as crush-fuzz, so mutating whole states still beats crush-fuzz's field-by-field edits on that machine.
-- crush-fuzz finds a few more register machine bugs than Jazzer.js started from the seeds, though fewer of its runs find one.
+- Crush-fuzz finds a few more register machine bugs than Jazzer.js started from the seeds, though fewer of its runs find one.
 - Jazzer.js from an empty corpus finds no register machine bug, and pure random is recorded as finding none, as [Strategies](#strategies) explains.
 - On the discount workload every strategy started from the seeds finds the bug in every run, crush-fuzz within milliseconds, while Jazzer.js from the seeds takes over a second, FuzzChick without the seeds misses one run, and Jazzer.js from an empty corpus finds it in only two.
 
@@ -63,13 +70,13 @@ Its rows sit in `results.json` beside the register machine's, and the chart draw
 
 A strategy is one way of searching for a bug's counterexample, and each is a file in `src/strategies/`:
 
-- **pure random:** draws two states apart under one observer. It found no bug in any run, so the bench no longer runs it and records each of its rows as a miss at the limit.
-- **hand-written:** the paper's hand-tuned generator, which builds an indistinguishable pair by construction.
-- **FuzzChick:** coverage-guided mutation of kept inputs, after Lampropoulos et al.'s FuzzChick.
-- **FuzzChick+seeds:** FuzzChick started from the seeds.
-- **Jazzer.js:** libFuzzer bytes decoded into an input by `src/strategies/codec.ts`, from an empty corpus.
-- **Jazzer.js+seeds:** the same, started from the seeds.
-- **crush-fuzz:** the plugin as a user installs it, in a fresh project whose test declares one property per bug, each called with every seed. crush records that project once, then crush-fuzz runs once per random seed over every property, searching each for the limit through its `targetTime` setting, so Vitest starts once per random seed rather than once per bug.
+- `pure random`: draws two states apart under one observer. It found no bug in any run, so the bench no longer runs it and records each of its rows as a miss at the limit.
+- `hand-written`: the paper's hand-tuned generator, which builds an indistinguishable pair by construction.
+- `FuzzChick`: coverage-guided mutation of kept inputs, after Lampropoulos et al.'s FuzzChick.
+- `FuzzChick+seeds`: FuzzChick started from the seeds.
+- `Jazzer.js`: libFuzzer bytes decoded into an input by `src/strategies/codec.ts`, from an empty corpus.
+- `Jazzer.js+seeds`: the same, started from the seeds.
+- `crush-fuzz`: the plugin as a user installs it, in a fresh project whose test declares one property per bug, each called with every seed. Crush records that project once, then crush-fuzz runs once per random seed over every property, searching each for the limit through its `targetTime` setting, so Vitest starts once per random seed rather than once per bug.
 
 ## Measures
 
@@ -77,7 +84,7 @@ The chart reports three figures for each strategy:
 
 - **Found:** the runs that found their bug, which the chart ranks by.
 - **Capped mean:** the mean search time over all runs, a miss counting as the limit, shown beside the found count and never in its place.
-- **Search and whole-run time:** the mean search time over the runs that found their bug, and the mean whole-run time over every run. Search time starts when each tool's own budget starts. Whole-run time runs from spawn to exit, so it includes Jazzer.js's process start, and it is kept for a miss too. crush-fuzz runs every bug in one Vitest process, so its whole-run time is its search time, or the limit on a miss.
+- **Search and whole-run time:** the mean search time over the runs that found their bug, and the mean whole-run time over every run. Search time starts when each tool's own budget starts. Whole-run time runs from spawn to exit, so it includes Jazzer.js's process start, and it is kept for a miss too. Crush-fuzz runs every bug in one Vitest process, so its whole-run time is its search time, or the limit on a miss.
 
 ### Fairness
 
@@ -103,7 +110,20 @@ The chart reports three figures for each strategy:
 - `workload/`: the register machine, its rules and property, the discount workload, and the cases its tests run, in a crush project of its own.
 - `runs/`: saved `results.json` files from earlier runs, which the takeaways and the plugin's design decisions were judged on.
 
+## Testing instructions
+
+The benchmark's own tests are beside its code in `src/`, and the workload's are in `workload/src/`. Each command runs from the repository root:
+
+- `vp test --run`: the benchmark's tests.
+- `vp run typecheck`: types, with `tsc`.
+- `vp run check`: formatting and lint together, through `vp check`.
+
+## Code style
+
+- `vite.config.ts` sets the format and the lint rules, and takes the ones our projects share from `lint.shared.ts`.
+- `.canon/canon.toml` names the shared rules on text and scripts, which are in `.canon-shared/`.
+
 ## License
 
-crush-fuzz-bench is released under the [MIT license](LICENSE), copyright 2026 Dustin Dowell.
+Crush-fuzz-bench is released under the [MIT license](LICENSE), copyright 2026 Dustin Dowell.
 The register machine and the hand-written generator are ported from [QuickChick/TestingNoninterference](https://github.com/QuickChick/TestingNoninterference), also under the MIT license, copyright 2012-2014 Catalin Hritcu, Leonidas Lampropoulos, Antal Spector-Zabusky, Arthur Azevedo de Amorim, Maxime Dénès, John Hughes, Benjamin C. Pierce and Dimitrios Vytiniotis.
