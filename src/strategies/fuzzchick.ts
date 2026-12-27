@@ -65,12 +65,12 @@ export const fuzzChickOf = (seeds: Variation[]): Strategy => {
     queue.push(...seeds)
     const mutatePair = ({ obs, a, b }: Variation): Variation =>
       r.pick<() => Variation>([
-        () => ({ obs, a: mutateState(r, a), b }),
-        () => ({ obs, a, b: mutateState(r, b) }),
-        () => ({ obs, a: mutateState(r, a), b: mutateState(r, b) }),
-        () => ({ obs, a, b: a }),
-        () => ({ obs, a: b, b }),
-        () => ({ obs: r.pick(labels), a, b }),
+        (): Variation => ({ obs, a: mutateState(r, a), b }),
+        (): Variation => ({ obs, a, b: mutateState(r, b) }),
+        (): Variation => ({ obs, a: mutateState(r, a), b: mutateState(r, b) }),
+        (): Variation => ({ obs, a, b: a }),
+        (): Variation => ({ obs, a: b, b }),
+        (): Variation => ({ obs: r.pick(labels), a, b }),
       ])()
     const next = (): Variation => {
       const parent = queue.length && r.int(0, 9) > 0 ? r.pick(queue) : undefined

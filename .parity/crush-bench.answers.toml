@@ -24,15 +24,15 @@ why = "Jazzer.js is one of the strategies the bench compares"
 verdict = "project"
 behavior = "the strategies the bench can run"
 
-[[files."package.json".89c1fca215bf]]
-why = "the bench runs its strategies in process, with fast-check for derived inputs, pure-rand for seeded draws and zod for settings"
-verdict = "project"
-behavior = "the strategies the bench can run"
-
 [[files."package.json".df4b9fc0e488]]
 why = "the bench times crush-fuzz, not crush"
 verdict = "project"
 behavior = "the description npm and GitHub show"
+
+[[files."package.json".f99e9b6e544c]]
+why = "the bench runs its strategies in process, with fast-check for derived inputs, pure-rand for seeded draws and zod for settings"
+verdict = "project"
+behavior = "the packages the bench runs on"
 [files."pnpm-workspace.yaml"]
 
 [[files."pnpm-workspace.yaml".b301d491257f]]
@@ -40,68 +40,48 @@ why = "the workload is its own crush project, so crush asks only about the searc
 verdict = "project"
 behavior = "which code crush records in the bench"
 
-[[files."pnpm-workspace.yaml".dec341332d16]]
-why = "the workload installs a crush prerelease newer than the minimum release age allows"
+[[files."pnpm-workspace.yaml".f88131a5c1b1]]
+why = "the workload installs a crush release newer than the minimum release age allows"
 verdict = "project"
-behavior = "installing the crush the workload records with"
+behavior = "which packages an install accepts"
 [files."scripts/chart.ts"]
 
-[[files."scripts/chart.ts".41fc8586faf7]]
+[[files."scripts/chart.ts".556b6cf04276]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
-behavior = "what the bench measures and charts"
+behavior = "what the bench measures and draws"
 
-[[files."scripts/chart.ts".48247c8f5917]]
+[[files."scripts/chart.ts".a6026771e33e]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
-behavior = "what the bench measures and charts"
+behavior = "what the bench measures and draws"
 
-[[files."scripts/chart.ts".4cf9d51cd752]]
+[[files."scripts/chart.ts".c5140a62530d]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
-behavior = "what the bench measures and charts"
-
-[[files."scripts/chart.ts".67e11b1a3a40]]
-why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
-verdict = "project"
-behavior = "what the bench measures and charts"
-
-[[files."scripts/chart.ts".6e4764641ea7]]
-why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
-verdict = "project"
-behavior = "what the bench measures and charts"
+behavior = "what the bench measures and draws"
 
 [[files."scripts/chart.ts".de355255a779]]
 why = "the bench has zod already, and its check stands in the chart, since results.json holds a hash of src"
 verdict = "project"
 behavior = "how the chart checks the finds it draws"
 
-[[files."scripts/chart.ts".e0c9bf6de1e9]]
+[[files."scripts/chart.ts".e0fb3aad6413]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
-behavior = "what the bench measures and charts"
+behavior = "what the bench measures and draws"
 
 [[files."scripts/chart.ts".e3dd027567fc]]
 why = "the bench has zod already, and its check stands in the chart, since results.json holds a hash of src"
 verdict = "project"
 behavior = "how the chart checks the finds it draws"
 
-[[files."scripts/chart.ts".e474f5922e4b]]
+[[files."scripts/chart.ts".e91a33e02c28]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
-behavior = "what the bench measures and charts"
-
-[[files."scripts/chart.ts".ef65dc7ed727]]
-why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
-verdict = "project"
-behavior = "what the bench measures and charts"
+behavior = "what the bench measures and draws"
 
 [[files."scripts/chart.ts".f3fee9683fdd]]
-why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
-verdict = "project"
-behavior = "what the bench measures and charts"
-
-[[files."scripts/chart.ts".fffde25e6066]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
 behavior = "what the bench measures and charts"
@@ -123,11 +103,6 @@ why = "the bench runs bug finders per bug and seed against a time limit and char
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
 
-[[files."src/bench.ts".3b46da41e1e2]]
-why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
-verdict = "project"
-behavior = "how the bench runs bug finders and charts their finds"
-
 [[files."src/bench.ts".478143fc43c7]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
@@ -138,10 +113,10 @@ why = "the bench runs bug finders per bug and seed against a time limit and char
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
 
-[[files."src/bench.ts".a4e25d065e8b]]
+[[files."src/bench.ts".5b55c6cdc364]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
-behavior = "how the bench runs bug finders and charts their finds"
+behavior = "what the bench measures and draws"
 
 [[files."src/bench.ts".a4e89115c43c]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
@@ -158,20 +133,25 @@ why = "the bench runs bug finders per bug and seed against a time limit and char
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
 
-[[files."src/bench.ts".c13381ee2d20]]
-why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
-verdict = "project"
-behavior = "how the bench runs bug finders and charts their finds"
-
 [[files."src/bench.ts".cabd4ca00055]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
 
+[[files."src/bench.ts".dd40a66344d5]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "what the bench measures and draws"
+
 [[files."src/bench.ts".df7bcc4896c4]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".e063f3dc7c54]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "what the bench measures and draws"
 
 [[files."src/bench.ts".e7dce34e596c]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"

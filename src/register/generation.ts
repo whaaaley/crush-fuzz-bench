@@ -1,6 +1,6 @@
 // The authors' hand-written SSNI generator, ported from QuickChick/TestingNoninterference's register/Generation.hs (MIT): GenSSNI's parameters, popInstrSSNI and smartVary.
 
-import fc from 'fast-check'
+import type { Random as FastCheckRandom } from 'fast-check'
 import { type Atom, type Block, type Instr, type Memory, type PcAtom, type StackFrame, type State, type Value, alloc, binops, blocksBelow, emptyMemory, frameAt } from '../../workload/src/machine.ts'
 import type { Variation } from '../../workload/src/indist.ts'
 import { type Label, flowsTo, labels, labelsBelow, lub } from '../../workload/src/rules.ts'
@@ -8,7 +8,7 @@ import { type Label, flowsTo, labels, labelsBelow, lub } from '../../workload/sr
 export type Random = { int: (min: number, max: number) => number; pick: <T>(items: readonly T[]) => T; frequency: <T>(options: [number, () => T][]) => T }
 
 // QuickCheck's choose takes its range in either order, so a reversed range is read low to high.
-export const randomOf = (random: fc.Random): Random => {
+export const randomOf = (random: FastCheckRandom): Random => {
   const int = (min: number, max: number): number => random.nextInt(Math.min(min, max), Math.max(min, max))
   const pick = <T>(items: readonly T[]): T => items[int(0, items.length - 1)] as T
   const frequency = <T>(options: [number, () => T][]): T => {
@@ -35,15 +35,15 @@ const genPointer = (r: Random, info: Info): Value => {
 }
 const genValue = (r: Random, info: Info): Value =>
   r.frequency<Value>([
-    [1, () => ({ kind: 'int', n: r.int(0, info.codeLen - 1) })],
-    [1, () => ({ kind: 'lab', label: genLabel(r) })],
-    ...(info.frames.length ? [[1, () => genPointer(r, info)] as [number, () => Value]] : []),
+    [1, (): Value => ({ kind: 'int', n: r.int(0, info.codeLen - 1) })],
+    [1, (): Value => ({ kind: 'lab', label: genLabel(r) })],
+    ...(info.frames.length ? [[1, (): Value => genPointer(r, info)] as [number, () => Value]] : []),
   ])
 const genAtom = (r: Random, info: Info): Atom => ({ value: genValue(r, info), label: genLabel(r) })
 const genPc = (r: Random, info: Info): PcAtom => ({ addr: r.int(0, info.codeLen - 1), label: genLabel(r) })
 const genRegs = (r: Random, info: Info): Atom[] => Array.from({ length: info.regs }, () => genAtom(r, info))
 const genStackFrame = (r: Random, info: Info): StackFrame => ({ regs: genRegs(r, info), pc: { addr: genPc(r, info).addr, label: genLabel(r) }, ret: r.int(0, info.regs - 1), label: genLabel(r) })
-const genStack = (r: Random, info: Info): StackFrame[] => r.frequency([[1, () => []], [9, () => [genStackFrame(r, info)]]])
+const genStack = (r: Random, info: Info): StackFrame[] => r.frequency([[1, (): StackFrame[] => []], [9, (): StackFrame[] => [genStackFrame(r, info)]]])
 
 // Generation.hs's ainstr: a structurally valid instruction, weighted, choosing registers by what they hold.
 export const ainstr = (r: Random, s: State): Instr => {
@@ -62,12 +62,12 @@ export const ainstr = (r: Random, s: State): Instr => {
   }
   const reg = (): number => r.int(0, s.regs.length - 1)
   const options: [number, () => Instr][] = [
-    [5, () => ({ op: 'Noop' })],
-    [10, () => ({ op: 'PcLab', r1: reg() })],
-    [10, () => ({ op: 'Lab', r1: reg(), r2: reg() })],
-    [10, () => ({ op: 'PutLab', label: genLabel(r), r1: reg() })],
-    [10, () => ({ op: 'Put', n: r.int(-10, 10), r1: reg() })],
-    [10, () => ({ op: 'Mov', r1: reg(), r2: reg() })],
+    [5, (): Instr => ({ op: 'Noop' })],
+    [10, (): Instr => ({ op: 'PcLab', r1: reg() })],
+    [10, (): Instr => ({ op: 'Lab', r1: reg(), r2: reg() })],
+    [10, (): Instr => ({ op: 'PutLab', label: genLabel(r), r1: reg() })],
+    [10, (): Instr => ({ op: 'Put', n: r.int(-10, 10), r1: reg() })],
+    [10, (): Instr => ({ op: 'Mov', r1: reg(), r2: reg() })],
   ]
   if (dptr.length) {
     options.push(
@@ -111,7 +111,7 @@ const genMemory = (r: Random, info: Omit<Info, 'frames'>): { mem: Memory; frames
 
 // The variation of one state: its high parts redrawn so the two stay indistinguishable to the observer.
 const varyValue = (r: Random, info: Info, value: Value): Value => {
-  if (value.kind === 'int') return { kind: 'int', n: r.frequency([[1, () => 0], [10, () => r.int(0, info.codeLen - 1)]]) }
+  if (value.kind === 'int') return { kind: 'int', n: r.frequency([[1, (): number => 0], [10, (): number => r.int(0, info.codeLen - 1)]]) }
   if (value.kind === 'ptr') return genPointer(r, info)
   return { kind: 'lab', label: genLabel(r) }
 }

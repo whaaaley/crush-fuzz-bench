@@ -1,4 +1,4 @@
-import fc from 'fast-check'
+import { Random as FastCheckRandom } from 'fast-check'
 import { xoroshiro128plus } from 'pure-rand/generator/xoroshiro128plus'
 import { type Atom, type Instr, type Memory, type State, type Value, binops, emptyMemory, taken } from '../../workload/src/machine.ts'
 import { type Random, randomOf } from '../register/generation.ts'
@@ -28,9 +28,9 @@ export const search = (table: Table, limitMs: number, next: () => Variation, kep
 const ops = ['Lab', 'MLab', 'PcLab', 'BCall', 'BRet', 'PutLab', 'Noop', 'Put', 'BinOp', 'Jump', 'Bnz', 'Load', 'Store', 'Write', 'Upgrade', 'Alloc', 'PSetOff', 'Halt', 'PGetOff', 'MSize', 'Mov'] as const
 const derivedValue = (r: Random): Value =>
   r.frequency<Value>([
-    [1, () => ({ kind: 'int', n: r.int(-10, 10) })],
-    [1, () => ({ kind: 'lab', label: r.pick(labels) })],
-    [1, () => ({ kind: 'ptr', ptr: { block: { index: r.int(0, 2), stamp: r.pick(labels) }, offset: r.int(-1, 3) } })],
+    [1, (): Value => ({ kind: 'int', n: r.int(-10, 10) })],
+    [1, (): Value => ({ kind: 'lab', label: r.pick(labels) })],
+    [1, (): Value => ({ kind: 'ptr', ptr: { block: { index: r.int(0, 2), stamp: r.pick(labels) }, offset: r.int(-1, 3) } })],
   ])
 export const derivedAtom = (r: Random): Atom => ({ value: derivedValue(r), label: r.pick(labels) })
 export const derivedInstr = (r: Random): Instr => {
@@ -59,4 +59,4 @@ export const derivedState = (r: Random): State => {
   return { imem, mem: derivedMemory(r), stack, regs, pc: { addr: r.int(0, imem.length - 1), label: r.pick(labels) } }
 }
 
-export const randomFor = (seed: number): Random => randomOf(new fc.Random(xoroshiro128plus(seed)))
+export const randomFor = (seed: number): Random => randomOf(new FastCheckRandom(xoroshiro128plus(seed)))
