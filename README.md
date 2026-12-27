@@ -22,7 +22,7 @@ The benchmark runs every search on one machine, one after another, so leave the 
 2. Install crush-fuzz's dependencies with `vp install` in `../crush-fuzz`.
 3. Install this repository's dependencies with `vp install` here.
 4. Run `vp run bench` here, which runs every strategy on every bug, except pure random, which [Strategies](#strategies) explains, and writes `results.json`.
-5. Run `vp run chart` here, which draws `results.svg` from `results.json`.
+5. Run `vp run chart` here, which draws `results.svg` from `results.json`. It refuses results that lack a strategy, or where one ran on other bugs or seeds than the rest.
 
 These environment variables change what a run covers:
 
@@ -35,9 +35,25 @@ These environment variables change what a run covers:
 A run replaces only its own rows in `results.json` and keeps the rest, as long as its runs, limit, machine and versions match the file's, which [Measures](#measures) details; so strategies can be run one at a time with `BENCH_STRATEGY`.
 The chart in this README comes from 5 runs per bug at 10 seconds each, the defaults, run one strategy at a time.
 
+## Results
+
+These are the register machine's runs in `results.json`, measured on 2026-12-11 on a MacBook with an Apple M2, with crush 0.3.0-next.11, Jazzer.js 4.0.0, 5 random seeds per bug and a limit of 10 seconds per run.
+All times are in seconds, and [Measures](#measures) says what each column means.
+Pure random was not run this time: it found nothing in earlier runs, so each of its rows is filled in as a miss at the limit.
+
+| Bug finder      | Runs that found their bug | Bugs found | Capped mean | Search mean | Whole-run mean |
+| --------------- | ------------------------: | ---------: | ----------: | ----------: | -------------: |
+| crush-fuzz      |                 30 of 190 |   12 of 38 |        9.40 |        6.22 |           9.40 |
+| hand-written    |                180 of 190 |   36 of 38 |        0.56 |        0.04 |           0.66 |
+| FuzzChick+seeds |                 86 of 190 |   19 of 38 |        6.16 |        1.51 |           6.25 |
+| FuzzChick       |                 60 of 190 |   20 of 38 |        7.35 |        1.61 |           7.45 |
+| Jazzer.js+seeds |                 40 of 190 |    9 of 38 |        8.33 |        2.08 |           9.44 |
+| pure random     |                  0 of 190 |    0 of 38 |       10.00 |        none |          10.00 |
+| Jazzer.js       |                  0 of 190 |    0 of 38 |       10.00 |        none |          11.34 |
+
 ## Takeaways
 
-These follow from `results.json`, which the chart draws:
+These follow from [Results](#results) and, for the discount workload, from its rows in `results.json`:
 
 - The paper's hand-written generator finds nearly every register machine bug, far more than any general search, since it builds indistinguishable pairs by construction.
 - FuzzChick, with or without the seeds, finds a register machine bug in two to three times as many runs as crush-fuzz, so mutating whole states still beats crush-fuzz's field-by-field edits on that machine.
@@ -80,10 +96,10 @@ A strategy is one way of searching for a bug's counterexample, and each is a fil
 
 ## Measures
 
-The chart reports three figures for each strategy:
+The table in [Results](#results) gives these figures for each strategy, and the chart draws the first:
 
-- **Found:** the runs that found their bug, which the chart ranks by.
-- **Capped mean:** the mean search time over all runs, a miss counting as the limit, shown beside the found count and never in its place.
+- **Found:** the runs that found their bug, and how many of the bugs any run found. Crush-fuzz stands first, and the others follow by their runs.
+- **Capped mean:** the mean search time over all runs, a miss counting as the limit, given beside the found count and never in its place.
 - **Search and whole-run time:** the mean search time over the runs that found their bug, and the mean whole-run time over every run. Search time starts when each tool's own budget starts. Whole-run time runs from spawn to exit, so it includes Jazzer.js's process start, and it is kept for a miss too. Crush-fuzz runs every bug in one Vitest process, so its whole-run time is its search time, or the limit on a miss.
 
 ### Fairness

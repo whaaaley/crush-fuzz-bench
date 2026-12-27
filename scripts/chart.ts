@@ -27,12 +27,15 @@ const resultsInput: z.ZodType<Results> = z.object({
 
 const results = resultsInput.parse(JSON.parse(readFileSync(new URL('../results.json', import.meta.url), 'utf8')))
 
-const labelWidth = 150
-const barWidth = 480
-const valueWidth = 400
-const barHeight = 16
-const barGap = 8
-const width = labelWidth + barWidth + valueWidth
+// The sizes, spacing and colors of the charts in our Go tools, such as canon's.
+const width = 720
+// The bars start a little further right than canon's, past the longest name.
+const barX = 124
+const barMax = 506
+const barHeight = 14
+const rowStep = 22
+// Mid-tone colors that read on both GitHub's light and dark backgrounds.
+const palette = Object.freeze({ text: '#6e7781', heading: '#8c959f', ours: '#2f81f7' })
 
 type Total = { strategy: string; found: number; runs: number; bugs: number; foundBugs: number; cappedMeanMs: number; searchMeanMs: number | null; wholeMeanMs: number | null }
 
@@ -54,47 +57,63 @@ const totals: Total[] = [...Map.groupBy(registerRows, ({ strategy }) => strategy
     wholeMeanMs: wholeTimes.length ? wholeTimes.reduce((sum, ms) => sum + ms, 0) / wholeTimes.length : null,
   }
 })
-totals.sort((a, b) => b.found - a.found || a.cappedMeanMs - b.cappedMeanMs)
+// crush-fuzz stands first, as our tool does in each of our charts, and the others follow by the runs that found their bug.
+totals.sort((a, b) => Number(b.strategy === 'crush-fuzz') - Number(a.strategy === 'crush-fuzz') || b.found - a.found || a.cappedMeanMs - b.cappedMeanMs)
+
+// The chart compares every strategy over the same runs, so results of a run that chose some strategies or bugs are refused rather than drawn as the whole comparison.
+const compared = ['crush-fuzz', 'hand-written', 'FuzzChick+seeds', 'FuzzChick', 'Jazzer.js+seeds', 'Jazzer.js', 'pure random']
+const missing = compared.filter((name) => !totals.some(({ strategy }) => strategy === name))
+const [first] = totals
+if (!first || missing.length) throw new Error(`results.json has no register machine rows for ${missing.join(', ')}, so run the whole benchmark first.`)
+// Each strategy's bugs by name with the runs of each, so equal counts over different bugs don't pass as the same runs.
+const coveredBy = (name: string): string =>
+  registerRows
+    .filter(({ strategy }) => strategy === name)
+    .map(({ bug, searchMs }) => `${bug} ${searchMs.length}`)
+    .toSorted()
+    .join()
+const uneven = compared.filter((name) => coveredBy(name) !== coveredBy(first.strategy))
+if (uneven.length) throw new Error(`results.json holds other runs for ${uneven.join(', ')} than for ${first.strategy}, so run the whole benchmark first.`)
 
 const parts: string[] = []
-let y = 44
-const note = `Ranked by runs that found their bug; the capped mean counts a miss as the ${results.limitMs / 1000} s limit, so it sits beside the count; the search mean covers only runs that found it, the whole-run mean every run from spawn to exit.`
-parts.push(`<text x="0" y="${y}" class="note">${note}</text>`)
+let y = 78
+parts.push(`<text x="0" y="${y}" class="section">IFC register machine, ${first.bugs} planted bugs</text>`)
 y += 24
-parts.push(`<text x="0" y="${y}" class="heading">Runs that found their bug, out of every bug times ${results.runs} seeds (longer is better)</text>`)
-y += 12
+parts.push(`<text x="0" y="${y}" class="heading">Runs that found their bug, out of ${first.runs} (longer is better)</text>`)
+y += 8
 
-for (const { strategy, found, runs, bugs, foundBugs, cappedMeanMs, searchMeanMs, wholeMeanMs } of totals) {
-  const length = Math.max(2, (found / runs) * barWidth)
-  const className = strategy === 'crush-fuzz' ? 'ours' : 'theirs'
-  parts.push(`<text x="0" y="${y + barHeight - 3}" class="label">${strategy}</text>`)
-  parts.push(`<rect x="${labelWidth}" y="${y}" width="${length.toFixed(1)}" height="${barHeight}" rx="3" class="${className}"/>`)
-  const seconds = (ms: number | null): string => (ms === null ? '-' : `${(ms / 1000).toFixed(2)} s`)
-  const value = `${found}/${runs}, ${foundBugs}/${bugs} bugs, capped ${seconds(cappedMeanMs)}; finds ${seconds(searchMeanMs)} search, ${seconds(wholeMeanMs)} whole per run`
-  parts.push(`<text x="${width}" y="${y + barHeight - 3}" text-anchor="end" class="value">${value}</text>`)
-  y += barHeight + barGap
+for (const { strategy, found } of totals) {
+  parts.push(`<text x="0" y="${y + 11}" class="label">${strategy}</text>`)
+  if (found > 0) parts.push(`<rect x="${barX}" y="${y}" width="${((found / first.runs) * barMax).toFixed(1)}" height="${barHeight}" rx="3" class="${strategy === 'crush-fuzz' ? 'ours' : 'theirs'}"/>`)
+  parts.push(`<text x="${width}" y="${y + 11}" text-anchor="end" class="value">${found}</text>`)
+  y += rowStep
 }
 
-const title = 'crush-fuzz compared with other bug finders, IFC register machine'
+const title = 'Crush-fuzz compared with other bug finders'
 const subtitle = `${results.runs} seeds, ${results.limitMs / 1000} s each, ${results.date}, ${results.cpu}`
-// Mid-tone colors that read on both GitHub's light and dark backgrounds.
-const palette = Object.freeze({ text: '#6e7781', heading: '#8c959f', theirs: '#6e7781', ours: '#2f81f7' })
+const ours = `crush-fuzz on crush ${results.versions['@whaaaley/crush'] ?? 'of an unknown version'}`
+const theirs = `Jazzer.js ${results.versions['@jazzer.js/core'] ?? 'of an unknown version'}, FuzzChick, hand-written and pure random`
+const theirsX = 18 + 7 * ours.length + 24
 const style = [
-  `.label, .value, .title, .heading, .note { font: 13px ui-sans-serif, system-ui, sans-serif; fill: ${palette.text} }`,
+  `.label, .value, .title, .heading { font: 13px ui-sans-serif, system-ui, sans-serif; fill: ${palette.text} }`,
   '.title { font-size: 14px; font-weight: 600 }',
-  '.note { font-size: 10px }',
   '.value { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px }',
   `.heading { font-weight: 600; fill: ${palette.heading} }`,
-  `.theirs { fill: ${palette.theirs} }`,
+  `.section { font: 600 13px ui-sans-serif, system-ui, sans-serif; fill: ${palette.text} }`,
+  `.theirs { fill: ${palette.heading}; fill-opacity: 0.6 }`,
   `.ours { fill: ${palette.ours} }`,
 ].join(' ')
 
 const svg = [
   // Only a viewBox, with no fixed width or height, so the chart scales to fill the page it sits on.
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${y + 8}" role="img" aria-label="${title}. ${subtitle}">`,
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${y + 10}" role="img" aria-label="${title}. ${subtitle}">`,
   `<style>${style}</style>`,
   `<text x="0" y="16" class="title">${title}</text>`,
-  `<text x="0" y="32" class="label">${subtitle}</text>`,
+  `<text x="${width}" y="16" text-anchor="end" class="label">${subtitle}</text>`,
+  '<rect x="0" y="29" width="12" height="12" rx="2" class="ours"/>',
+  `<text x="18" y="40" class="label">${ours}</text>`,
+  `<rect x="${theirsX}" y="29" width="12" height="12" rx="2" class="theirs"/>`,
+  `<text x="${theirsX + 18}" y="40" class="label">${theirs}</text>`,
   ...parts,
   '</svg>',
   '',
