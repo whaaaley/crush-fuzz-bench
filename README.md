@@ -21,7 +21,7 @@ The benchmark runs every search on one machine, one after another, so leave the 
 1. Clone this repository into the same folder as a crush-fuzz checkout, since the benchmark reads crush-fuzz from `../crush-fuzz`.
 2. Install crush-fuzz's dependencies with `vp install` in `../crush-fuzz`.
 3. Install this repository's dependencies with `vp install` here.
-4. Run `vp run bench` here, which runs every strategy on every bug, except pure random, which [Strategies](#strategies) explains, and writes `results.json`.
+4. Run `vp run bench` here, which runs every strategy on every bug and writes `results.json`.
 5. Run `vp run chart` here, which draws `results.svg` from `results.json`. It refuses results that lack a strategy, or where one ran on other bugs or seeds than the rest.
 
 These environment variables change what a run covers:
@@ -86,7 +86,7 @@ Its rows sit in `results.json` beside the register machine's, and the chart draw
 
 A strategy is one way of searching for a bug's counterexample, and each is a file in `src/strategies/`:
 
-- `pure random`: draws two states apart under one observer. It found no bug in any run, so the bench no longer runs it and records each of its rows as a miss at the limit.
+- `pure random`: draws two states apart under one observer.
 - `hand-written`: the paper's hand-tuned generator, which builds an indistinguishable pair by construction.
 - `FuzzChick`: coverage-guided mutation of kept inputs, after Lampropoulos et al.'s FuzzChick.
 - `FuzzChick+seeds`: FuzzChick started from the seeds.
