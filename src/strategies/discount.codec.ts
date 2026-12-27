@@ -15,4 +15,4 @@ export const orderOf = (bytes: Uint8Array): Order => {
 }
 
 // The writer mirrors each read above in the same order.
-export const bytesOfOrder = ({ total, tier, items }: Order): Uint8Array => Uint8Array.from([total >> 8, total & 0xff, tier.length, ...[...tier].map((each) => each.charCodeAt(0)), items.length, ...items.map((each) => each & 0xff)])
+export const bytesOfOrder = ({ total, tier, items }: Order): Uint8Array => Uint8Array.from([total >> 8, total & 0xff, tier.length, ...tier.split('').map((each) => each.charCodeAt(0)), items.length, ...items.map((each) => each & 0xff)])

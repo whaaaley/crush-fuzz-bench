@@ -3,7 +3,13 @@
 import { type Atom, type Block, type Frame, type Memory, type PcAtom, type StackFrame, type State, frameAt, present, sameValue, step, take, taken } from './machine.ts'
 import { type Label, type Table, flowsTo, labelsBelow } from './rules.ts'
 
-const sameList = <T>(a: T[], b: T[], same: (x: T, y: T) => boolean): boolean => take('list length', a.length === b.length) && a.every((x, i) => same(x, b[i] as T))
+const sameList = <T>(a: T[], b: T[], same: (x: T, y: T) => boolean): boolean => {
+  if (!take('list length', a.length === b.length)) return false
+  return a.every((x, i) => {
+    const y = b[i]
+    return y !== undefined && same(x, y)
+  })
+}
 
 // Two atoms are indistinguishable with equal labels, and equal values when the label is low.
 export const indistAtom = (obs: Label) => {

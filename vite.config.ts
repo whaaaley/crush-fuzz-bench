@@ -6,7 +6,7 @@ export default defineConfig({
     printWidth: 240,
     semi: false,
     singleQuote: true,
-    ignorePatterns: ['package.json', '.canon-shared/**', 'pnpm-lock.yaml', 'results.json', 'runs/**', 'src/register/**'],
+    ignorePatterns: ['package.json', '.canon-shared/**', 'pnpm-lock.yaml', 'results.json', 'runs/**'],
   },
   lint: {
     plugins: ['typescript', 'unicorn', 'oxc', 'import', 'promise'],
@@ -16,18 +16,8 @@ export default defineConfig({
       ...codeRules,
     },
     overrides: [
-      // results.json holds a hash of these folders, so any change to them asks for the whole benchmark again. Take these out before the next full run, and fix what they hide.
-      {
-        files: ['src/**', 'workload/**'],
-        rules: {
-          'typescript/consistent-type-assertions': 'off',
-          'typescript/no-unsafe-return': 'off',
-          'typescript/no-unsafe-call': 'off',
-          'typescript/no-misused-spread': 'off',
-          'no-template-curly-in-string': 'off',
-          'import/no-named-as-default-member': 'off',
-        },
-      },
+      // Copied into a project where crush and crush-fuzz are installed, so their types are unknown here.
+      { files: ['src/strategies/crush-fuzz.config.ts'], rules: { 'typescript/no-unsafe-call': 'off', 'typescript/no-unsafe-return': 'off' } },
     ],
   },
   test: { include: ['src/**/*.test.ts'] },

@@ -82,42 +82,40 @@ const parseCond = (words: string[]): Cond => {
   return { kind: 'le', left: parseExpr(words), right: parseExpr(words) }
 }
 
-// A rule reads `<kind> ::= << <check> , <result> , <pc> >>`, its result `__` where the instruction writes no value.
-const parseRule = (line: string): [Kind, Rule] => {
-  const [kind, , , ...words] = line.split(/\s+/)
+// A rule reads `<< <check> , <result> , <pc> >>`, its result `__` where the instruction writes no value.
+const parseRule = (line: string): Rule => {
+  const [, ...words] = line.split(/\s+/)
   const allow = parseCond(words)
   words.splice(0, words.indexOf(',') + 1)
   const isResultEmpty = words[0] === '__'
   const result = isResultEmpty ? null : parseExpr(words)
   words.splice(0, words.indexOf(',') + 1)
-  return [kind as Kind, { allow, result, pc: parseExpr(words) }]
+  return { allow, result, pc: parseExpr(words) }
 }
 
 // The correct rule table, as Rules.hs's defaultTable writes it.
-export const defaultTable: Table = Object.fromEntries(
-  [
-    'PUT     ::=  << TRUE , BOT , LabPC >>',
-    'MOV     ::=  << TRUE , Lab1 , LabPC >>',
-    'LOAD    ::=  << TRUE , Lab3 , JOIN LabPC ( JOIN Lab1 Lab2 ) >>',
-    'STORE   ::=  << LE ( JOIN Lab1 LabPC ) Lab2 , Lab3 , LabPC >>',
-    'BINOP   ::=  << TRUE , JOIN Lab1 Lab2 , LabPC >>',
-    'NOOP    ::=  << TRUE , __ , LabPC >>',
-    'JUMP    ::=  << TRUE , __ , JOIN LabPC Lab1 >>',
-    'BNZ     ::=  << TRUE , __ , JOIN Lab1 LabPC >>',
-    'BCALL   ::=  << TRUE , JOIN Lab2 LabPC , JOIN Lab1 LabPC >>',
-    'BRET    ::=  << LE ( JOIN Lab1 LabPC ) ( JOIN Lab2 Lab3 ) , Lab2 , Lab3 >>',
-    'PUTLAB  ::=  << TRUE , BOT , LabPC >>',
-    'LAB     ::=  << TRUE , BOT , LabPC >>',
-    'PCLAB   ::=  << TRUE , BOT , LabPC >>',
-    'ALLOC   ::=  << TRUE , JOIN Lab1 Lab2 , LabPC >>',
-    'WRITE   ::=  << LE ( JOIN ( JOIN LabPC Lab1 ) Lab3 ) ( JOIN Lab2 Lab4 ) , Lab4 , LabPC >>',
-    'UPGRADE  ::=  << AND ( LE Lab3 ( JOIN Lab4 Lab2 ) ) ( LE ( JOIN ( JOIN LabPC Lab5 ) Lab1 ) Lab2 ) , Lab4 , LabPC >>',
-    'PSETOFF ::=  << TRUE , JOIN Lab1 Lab2 , LabPC >>',
-    'PGETOFF ::=  << TRUE , Lab1 , LabPC >>',
-    'MSIZE   ::=  << TRUE , Lab2 , JOIN LabPC Lab1 >>',
-    'MLAB    ::=  << TRUE , Lab1 , LabPC >>',
-  ].map(parseRule),
-) as Table
+export const defaultTable: Table = {
+  PUT: parseRule('<< TRUE , BOT , LabPC >>'),
+  MOV: parseRule('<< TRUE , Lab1 , LabPC >>'),
+  LOAD: parseRule('<< TRUE , Lab3 , JOIN LabPC ( JOIN Lab1 Lab2 ) >>'),
+  STORE: parseRule('<< LE ( JOIN Lab1 LabPC ) Lab2 , Lab3 , LabPC >>'),
+  BINOP: parseRule('<< TRUE , JOIN Lab1 Lab2 , LabPC >>'),
+  NOOP: parseRule('<< TRUE , __ , LabPC >>'),
+  JUMP: parseRule('<< TRUE , __ , JOIN LabPC Lab1 >>'),
+  BNZ: parseRule('<< TRUE , __ , JOIN Lab1 LabPC >>'),
+  BCALL: parseRule('<< TRUE , JOIN Lab2 LabPC , JOIN Lab1 LabPC >>'),
+  BRET: parseRule('<< LE ( JOIN Lab1 LabPC ) ( JOIN Lab2 Lab3 ) , Lab2 , Lab3 >>'),
+  PUTLAB: parseRule('<< TRUE , BOT , LabPC >>'),
+  LAB: parseRule('<< TRUE , BOT , LabPC >>'),
+  PCLAB: parseRule('<< TRUE , BOT , LabPC >>'),
+  ALLOC: parseRule('<< TRUE , JOIN Lab1 Lab2 , LabPC >>'),
+  WRITE: parseRule('<< LE ( JOIN ( JOIN LabPC Lab1 ) Lab3 ) ( JOIN Lab2 Lab4 ) , Lab4 , LabPC >>'),
+  UPGRADE: parseRule('<< AND ( LE Lab3 ( JOIN Lab4 Lab2 ) ) ( LE ( JOIN ( JOIN LabPC Lab5 ) Lab1 ) Lab2 ) , Lab4 , LabPC >>'),
+  PSETOFF: parseRule('<< TRUE , JOIN Lab1 Lab2 , LabPC >>'),
+  PGETOFF: parseRule('<< TRUE , Lab1 , LabPC >>'),
+  MSIZE: parseRule('<< TRUE , Lab2 , JOIN LabPC Lab1 >>'),
+  MLAB: parseRule('<< TRUE , Lab1 , LabPC >>'),
+}
 
 // Mutate.hs's systematic mutations: drop one label from a check's left side, from a result, or from the pc, the pc's own label moving to the result.
 const breakExpr = (expr: Expr): Expr[] => {
@@ -142,7 +140,7 @@ const andConds = (conds: Cond[]): Cond => conds.reduce<Cond>((left, right) => ({
 const dropEach = <T>(items: T[]): T[][] => items.map((_, index) => items.filter((__, other) => other !== index))
 
 // Each label but the pc's, paired with the rest, as Mutate.hs's dropEachButNotPC moves one label from the pc to the result.
-const dropEachButNotPC = (exprs: Expr[]): [Expr, Expr[]][] => exprs.flatMap((expr, index) => (expr.kind === 'pc' ? [] : [[expr, exprs.filter((_, other) => other !== index)] as [Expr, Expr[]]]))
+const dropEachButNotPC = (exprs: Expr[]): [Expr, Expr[]][] => exprs.flatMap<[Expr, Expr[]]>((expr, index) => (expr.kind === 'pc' ? [] : [[expr, exprs.filter((_, other) => other !== index)]]))
 
 const mutatePC = (result: Expr | null, pc: Expr): { result: Expr | null; pc: Expr }[] => {
   const parts = breakExpr(pc)

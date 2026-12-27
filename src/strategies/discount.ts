@@ -18,7 +18,7 @@ const searchOrders = (isPlanted: boolean, limitMs: number, next: () => Order, ke
 }
 
 // The values a library derives from the type alone, as the spike's plain arbitraries: any total up to 1000, a short string of letters, a short list of numbers.
-const letters = [...'abcdefghijklmnopqrstuvwxyz']
+const letters = 'abcdefghijklmnopqrstuvwxyz'.split('')
 const plainTier = (r: Random): string => Array.from({ length: r.int(0, 8) }, () => r.pick(letters)).join('')
 const plainItems = (r: Random): number[] => Array.from({ length: r.int(0, 10) }, () => r.int(-100, 100))
 const plainOrder = (r: Random): Order => ({ total: r.int(0, 1000), tier: plainTier(r), items: plainItems(r) })
