@@ -1,0 +1,341 @@
+[files]
+[files.".gitignore"]
+
+[[files.".gitignore".c7e6af1e581c]]
+why = "the workload is a crush project, whose record lands in .crush"
+verdict = "project"
+behavior = "ignoring the record crush writes for the workload"
+[files.LICENSE]
+
+[[files.LICENSE.9bdbf9db694f]]
+why = "the bench ports the QuickChick register machine, whose MIT notice it must carry"
+verdict = "project"
+behavior = "the notices the repository carries"
+[files."README.md"]
+
+[[files."README.md".00546cc633ab]]
+why = "crush-fuzz-bench measures bug finders on planted bugs, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".0252e5de5f14]]
+why = "crush-fuzz-bench measures bug finders on planted bugs, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".1b94cd979afc]]
+why = "crush-fuzz-bench measures bug finders on planted bugs, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".1cf1b3d5b74e]]
+why = "crush-fuzz-bench measures bug finders on planted bugs, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".257f70e9d2cf]]
+why = "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".350006727691]]
+why = "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".3f423132899a]]
+why = "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".3fa613ea885f]]
+why = "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".41e6cfe3cd7c]]
+why = "crush-fuzz-bench measures bug finders on planted bugs, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".5245043aadae]]
+why = "crush-fuzz-bench measures bug finders on planted bugs, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".564836c47899]]
+why = "crush-fuzz-bench measures bug finders on planted bugs, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".691f39357443]]
+why = "crush-fuzz-bench measures bug finders on planted bugs, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".7f6d5f1ae2b3]]
+why = "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".883ff62ae9e4]]
+why = "crush-fuzz-bench measures bug finders on planted bugs, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".88e31c583bab]]
+why = "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".98a95ac7a1f2]]
+why = "crush-fuzz-bench measures bug finders on planted bugs, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".9bc07e7cdb2a]]
+why = "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".acdd70b81319]]
+why = "crush-fuzz-bench measures bug finders on planted bugs, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".b9e36f7a344e]]
+why = "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".c25291072e63]]
+why = "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a reader of the bench"
+
+[[files."README.md".cad4f86c4014]]
+why = "crush-fuzz-bench measures bug finders on planted bugs, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".ce7e65d6a5bd]]
+why = "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".d4d7f7548af3]]
+why = "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".e583e6db103c]]
+why = "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+
+[[files."README.md".ff285fcf3201]]
+why = "crush-fuzz-bench measures bug-finding strategies on one register machine, not whole mutation runs on real projects"
+verdict = "project"
+behavior = "what the README tells a crush-fuzz-bench user and contributor"
+[files."package.json"]
+
+[[files."package.json".3de6764b9214]]
+why = "Jazzer.js is one of the strategies the bench compares"
+verdict = "project"
+behavior = "the strategies the bench can run"
+
+[[files."package.json".89c1fca215bf]]
+why = "the bench runs its strategies in process, with fast-check for derived inputs, pure-rand for seeded draws and zod for settings"
+verdict = "project"
+behavior = "the strategies the bench can run"
+
+[[files."package.json".df4b9fc0e488]]
+why = "the bench times crush-fuzz, not crush"
+verdict = "project"
+behavior = "the description npm and GitHub show"
+[files."pnpm-workspace.yaml"]
+
+[[files."pnpm-workspace.yaml".b301d491257f]]
+why = "the workload is its own crush project, so crush asks only about the searched code"
+verdict = "project"
+behavior = "which code crush records in the bench"
+
+[[files."pnpm-workspace.yaml".dec341332d16]]
+why = "the workload installs a crush prerelease newer than the minimum release age allows"
+verdict = "project"
+behavior = "installing the crush the workload records with"
+[files."scripts/chart.ts"]
+
+[[files."scripts/chart.ts".43c182904e45]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "what the bench measures and charts"
+
+[[files."scripts/chart.ts".4cf9d51cd752]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "what the bench measures and charts"
+
+[[files."scripts/chart.ts".6e4764641ea7]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "what the bench measures and charts"
+
+[[files."scripts/chart.ts".7b7e86b3fc7f]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "what the bench measures and charts"
+
+[[files."scripts/chart.ts".92be9e42e464]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."scripts/chart.ts".aca0b25215c4]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."scripts/chart.ts".ca9b9fc4d5ff]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."scripts/chart.ts".de355255a779]]
+why = "the bench has zod already, and its check stands in the chart, since results.json holds a hash of src"
+verdict = "project"
+behavior = "how the chart checks the finds it draws"
+
+[[files."scripts/chart.ts".e0c9bf6de1e9]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "what the bench measures and charts"
+
+[[files."scripts/chart.ts".e3dd027567fc]]
+why = "the bench has zod already, and its check stands in the chart, since results.json holds a hash of src"
+verdict = "project"
+behavior = "how the chart checks the finds it draws"
+
+[[files."scripts/chart.ts".f3fee9683fdd]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "what the bench measures and charts"
+
+[[files."scripts/chart.ts".f45104b26cf1]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "what the bench measures and charts"
+
+[[files."scripts/chart.ts".fffde25e6066]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "what the bench measures and charts"
+[files."src/bench.ts"]
+
+[[files."src/bench.ts".0081451ad145]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".14da77ca4a71]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".32265063439d]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".4aaa91f6a76d]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".5660ff007e02]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".56fc18af0b39]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".6bebfad49f22]]
+why = "the bench gives each bug finder one limit per bug and seed, and splits no run of another tool into steps"
+verdict = "project"
+behavior = "how the bench runs bug finders and records their finds"
+
+[[files."src/bench.ts".78f62e8ee433]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".9519318399ae]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".a2e08f36d945]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".a4e89115c43c]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".b6be286a70e0]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".f405bedd88e1]]
+why = "the bench gives each bug finder one limit per bug and seed, and splits no run of another tool into steps"
+verdict = "project"
+behavior = "how the bench runs bug finders and records their finds"
+
+[[files."src/bench.ts".fa68051979c6]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".fd0454035ac2]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "what the bench measures and charts"
+[files."src/results.ts"]
+
+[[files."src/results.ts".90261e2ed851]]
+why = "the bench records finds per bug and seed within a limit, not timed steps of two tools"
+verdict = "project"
+behavior = "the shape of the finds in results.json"
+
+[[files."src/results.ts".aba09d4ef316]]
+why = "the bench records finds per bug and seed within a limit, not timed steps of two tools"
+verdict = "project"
+behavior = "the shape of the finds in results.json"
+[files."tsconfig.json"]
+
+[[files."tsconfig.json".3fcadf4a9692]]
+why = "src/strategies/crush-fuzz.config.ts is copied into a fresh workload that installs crush-fuzz, so this checkout cannot type-check it"
+verdict = "project"
+behavior = "which files the type check covers"
+[files."vite.config.ts"]
+
+[[files."vite.config.ts".1fc6b3017acf]]
+why = "saved runs are data, and the generator ported from the paper stays line for line with its source"
+verdict = "project"
+behavior = "which files the formatter leaves alone"
+
+[[files."vite.config.ts".97af53885c66]]
+why = "results.json holds a hash of src and workload, so a lint fix there would ask for the whole benchmark again"
+verdict = "project"
+behavior = "which folders keep code the shared lint rules would change"
+
+[[files."vite.config.ts".fe9fc28c5b4e]]
+why = "the bench has its own codec tests, kept apart from the workload tests"
+verdict = "project"
+behavior = "the bench own tests"
