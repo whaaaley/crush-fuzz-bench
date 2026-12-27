@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Runs one check by name, such as `scripts/check lint`.
+set -euo pipefail
+
+lint() {
+  vp check
+  vp run typecheck
+  canon check
+}
+
+test() {
+  vp test --run
+}
+
+"${1:?name a check, such as lint}"

@@ -1,10 +1,11 @@
 {
   "name": "crush-fuzz-bench",
-  "version": "1.0.0",
+  "version": "0.0.0",
   "description": "Times crush-fuzz against other bug finders on the register machine noninterference benchmark",
   "scripts": {
     "bench": "node src/bench.ts",
     "check": "vp check",
+    "install-hooks": "git config core.hooksPath .hooks",
     "typecheck": "tsc",
     "lint": "vp lint --deny-warnings --report-unused-disable-directives",
     "chart": "node scripts/chart.ts"

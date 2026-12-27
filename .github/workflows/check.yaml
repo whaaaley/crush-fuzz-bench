@@ -1,0 +1,82 @@
+name: Check
+
+# The checks run on their own for a pull request and as the gate release.yaml calls before it tags.
+on:
+  pull_request:
+  workflow_call:
+  workflow_dispatch:
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  # Each commit a pull request brings, or a release would hold, must be one Conventional Commits line, as the commit-msg hook asks of each commit made here.
+  messages:
+    name: Commit messages
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Clone repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Go
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: stable
+          cache: false
+
+      - name: Commit messages
+        env:
+          PULL_BASE: ${{ github.event.pull_request.base.sha }}
+          UNCHECKED: 092a996e7ecf0e10c4afca882099c7b837955590
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          GOBIN="$RUNNER_TEMP" go install github.com/whaaaley/motto@v0.2.34
+          # Before the first release no tag exists, so every commit after the last one made without the hook is checked.
+          newest=$(git describe --tags --match 'v*' --exclude '*-*' --abbrev=0 "$HEAD_SHA" 2>/dev/null || echo "$UNCHECKED")
+          commits=$(git rev-list "${PULL_BASE:-$newest}..$HEAD_SHA")
+          for commit in $commits; do
+            git log -1 --format=%B "$commit" > "$RUNNER_TEMP/message"
+            "$RUNNER_TEMP/motto" --file "$RUNNER_TEMP/message"
+          done
+
+  check:
+    name: Lint and tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Clone repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Set up Vite+
+        uses: voidzero-dev/setup-vp@cab1ab9eaff52d4857875f4f2c016e36af8f2c76 # v1.22.0
+        with:
+          node-version-file: .node-version
+          run-install: false
+
+      - name: Install dependencies
+        run: vp install --frozen-lockfile
+
+      - name: Set up Go
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: stable
+          cache: false
+
+      # The lint check also runs canon, which reads the project's rules.
+      - name: Lint
+        run: |
+          GOBIN="$RUNNER_TEMP" go install github.com/whaaaley/canon@v0.10.36
+          PATH="$RUNNER_TEMP:$PATH" scripts/check lint
+
+      - name: Tests
+        run: scripts/check test
