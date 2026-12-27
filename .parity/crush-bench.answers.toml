@@ -1,10 +1,4 @@
 [files]
-[files.".canon-shared/tests.toml"]
-
-[[files.".canon-shared/tests.toml".file]]
-why = "this bench has tests and crush-bench has none, so only this one holds the rules on tests"
-verdict = "project"
-behavior = "which rules hold in the tests"
 [files.".gitignore"]
 
 [[files.".gitignore".c7e6af1e581c]]
@@ -85,20 +79,9 @@ behavior = "what the bench measures and draws"
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
 behavior = "what the bench measures and charts"
-[files."scripts/check"]
-
-[[files."scripts/check".2ed28de429c7]]
-why = "this bench has unit tests, and crush-bench has none"
-verdict = "project"
-behavior = "which checks scripts/check offers"
 [files."src/bench.ts"]
 
-[[files."src/bench.ts".0dbdc6d40918]]
-why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
-verdict = "project"
-behavior = "how the bench runs bug finders and charts their finds"
-
-[[files."src/bench.ts".14da77ca4a71]]
+[[files."src/bench.ts".04430c738f2a]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
@@ -113,17 +96,12 @@ why = "the bench runs bug finders per bug and seed against a time limit and char
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
 
-[[files."src/bench.ts".5b55c6cdc364]]
-why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
-verdict = "project"
-behavior = "what the bench measures and draws"
-
-[[files."src/bench.ts".a4e89115c43c]]
+[[files."src/bench.ts".67bb0c57a470]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
 
-[[files."src/bench.ts".adf8f1c21480]]
+[[files."src/bench.ts".6e757fd29c73]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
@@ -138,22 +116,27 @@ why = "the bench runs bug finders per bug and seed against a time limit and char
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
 
-[[files."src/bench.ts".dd40a66344d5]]
-why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
-verdict = "project"
-behavior = "what the bench measures and draws"
-
-[[files."src/bench.ts".df7bcc4896c4]]
+[[files."src/bench.ts".db8b778ded6d]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
 
-[[files."src/bench.ts".e063f3dc7c54]]
+[[files."src/bench.ts".e7dce34e596c]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
-behavior = "what the bench measures and draws"
+behavior = "how the bench runs bug finders and charts their finds"
 
-[[files."src/bench.ts".e7dce34e596c]]
+[[files."src/bench.ts".efec360a8f8b]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".f0933ca5f4b3]]
+why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
+verdict = "project"
+behavior = "how the bench runs bug finders and charts their finds"
+
+[[files."src/bench.ts".f4cf627eb180]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
@@ -176,17 +159,12 @@ verdict = "project"
 behavior = "which files the type check covers"
 [files."vite.config.ts"]
 
-[[files."vite.config.ts".1fc6b3017acf]]
-why = "saved runs are data, and the generator ported from the paper stays line for line with its source"
+[[files."vite.config.ts".c46e70f5dde1]]
+why = "this bench keeps no runs folder, and its copied config stands in src/strategies, while crush-bench copies its workloads"
 verdict = "project"
-behavior = "which files the formatter leaves alone"
+behavior = "which files the linter passes over or reads without types"
 
-[[files."vite.config.ts".97af53885c66]]
-why = "results.json holds a hash of src and workload, so a lint fix there would ask for the whole benchmark again"
+[[files."vite.config.ts".cb2d9485a182]]
+why = "this bench keeps no runs folder, and its copied config stands in src/strategies, while crush-bench copies its workloads"
 verdict = "project"
-behavior = "which folders keep code the shared lint rules would change"
-
-[[files."vite.config.ts".fe9fc28c5b4e]]
-why = "the bench has its own codec tests, kept apart from the workload tests"
-verdict = "project"
-behavior = "the bench own tests"
+behavior = "which files the linter passes over or reads without types"
