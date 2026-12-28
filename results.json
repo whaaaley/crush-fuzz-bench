@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-11",
-  "node": "v26.15.0",
+  "date": "2026-12-28",
+  "node": "v26.13.0",
   "cpu": "Apple M2",
   "versions": {
-    "bench": "b57ce538e421",
-    "crush-fuzz": "dc8428b50ff4",
-    "@whaaaley/crush": "0.3.0-next.11",
-    "vite-plus": "1.7.0",
+    "bench": "70debaa7b43c",
+    "crush-fuzz": "b82525c1a358",
+    "@whaaaley/crush": "0.3.15",
+    "vite-plus": "1.12.0",
     "@jazzer.js/core": "4.0.0",
-    "fast-check": "4.11.0"
+    "fast-check": "5.0.1"
   },
   "runs": 5,
   "limitMs": 10000,
@@ -16,880 +16,6 @@
     {
       "workload": "register",
       "bug": "ALLOC#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "ALLOC#1",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#1",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#2",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BINOP#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BINOP#1",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BNZ#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BNZ#1",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#1",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#2",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#3",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "JUMP#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "JUMP#1",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "LOAD#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "LOAD#1",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "LOAD#2",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MLAB#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MOV#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MSIZE#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MSIZE#1",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "NOOP#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "PGETOFF#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "PSETOFF#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "PSETOFF#1",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "STORE#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "STORE#1",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "STORE#2",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#1",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#2",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#3",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#4",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#0",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#1",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#2",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#3",
-      "strategy": "pure random",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "ALLOC#0",
       "strategy": "hand-written",
       "revealed": false,
       "found": 0,
@@ -903,11 +29,11 @@
         null
       ],
       "wholeMs": [
-        10104,
-        10109,
-        10107,
         10101,
-        10101
+        10112,
+        10104,
+        10106,
+        10098
       ]
     },
     {
@@ -926,11 +52,11 @@
         null
       ],
       "wholeMs": [
-        10105,
-        10107,
+        10099,
+        10098,
         10102,
-        10104,
-        10107
+        10099,
+        10099
       ]
     },
     {
@@ -945,15 +71,15 @@
         15,
         9,
         9,
-        14,
-        10
+        13,
+        9
       ],
       "wholeMs": [
-        116,
-        109,
+        114,
         106,
-        121,
-        111
+        105,
+        111,
+        106
       ]
     },
     {
@@ -966,17 +92,17 @@
       "cappedMeanMs": 15,
       "searchMs": [
         3,
+        14,
         15,
-        16,
         18,
-        23
+        27
       ],
       "wholeMs": [
-        105,
-        115,
+        98,
+        111,
         113,
-        119,
-        126
+        120,
+        131
       ]
     },
     {
@@ -992,14 +118,14 @@
         9,
         13,
         5,
-        11
+        10
       ],
       "wholeMs": [
+        107,
+        105,
         109,
-        110,
-        112,
-        106,
-        118
+        103,
+        107
       ]
     },
     {
@@ -1009,20 +135,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 68,
+      "cappedMeanMs": 61,
       "searchMs": [
         45,
-        23,
-        150,
-        96,
-        24
+        21,
+        134,
+        81,
+        22
       ],
       "wholeMs": [
         142,
-        130,
-        255,
-        196,
-        140
+        118,
+        229,
+        179,
+        117
       ]
     },
     {
@@ -1032,20 +158,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 75,
+      "cappedMeanMs": 69,
       "searchMs": [
-        80,
-        63,
-        18,
-        131,
-        85
+        74,
+        61,
+        17,
+        118,
+        73
       ],
       "wholeMs": [
-        196,
-        167,
-        120,
-        234,
-        194
+        170,
+        170,
+        125,
+        222,
+        167
       ]
     },
     {
@@ -1055,20 +181,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 24,
+      "cappedMeanMs": 23,
       "searchMs": [
-        6,
-        48,
-        25,
-        9,
-        33
+        5,
+        44,
+        24,
+        8,
+        32
       ],
       "wholeMs": [
-        110,
-        154,
-        128,
-        112,
-        134
+        102,
+        142,
+        123,
+        107,
+        133
       ]
     },
     {
@@ -1078,20 +204,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 21,
+      "cappedMeanMs": 20,
       "searchMs": [
-        26,
+        25,
         4,
-        53,
-        16,
+        50,
+        15,
         8
       ],
       "wholeMs": [
-        126,
-        108,
-        151,
         122,
-        114
+        101,
+        147,
+        112,
+        108
       ]
     },
     {
@@ -1101,20 +227,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 32,
+      "cappedMeanMs": 30,
       "searchMs": [
-        20,
-        46,
-        39,
-        13,
-        40
+        19,
+        42,
+        36,
+        12,
+        39
       ],
       "wholeMs": [
-        123,
-        149,
-        139,
-        114,
-        139
+        119,
+        141,
+        137,
+        108,
+        141
       ]
     },
     {
@@ -1124,20 +250,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 57,
+      "cappedMeanMs": 52,
       "searchMs": [
-        50,
-        100,
-        40,
-        14,
-        83
+        48,
+        88,
+        35,
+        13,
+        76
       ],
       "wholeMs": [
-        162,
-        202,
-        145,
-        115,
-        187
+        152,
+        185,
+        133,
+        109,
+        173
       ]
     },
     {
@@ -1149,18 +275,18 @@
       "runs": 5,
       "cappedMeanMs": 10,
       "searchMs": [
-        16,
+        15,
         7,
-        12,
+        11,
         10,
         7
       ],
       "wholeMs": [
-        117,
-        106,
-        110,
         112,
-        111
+        103,
+        109,
+        107,
+        105
       ]
     },
     {
@@ -1170,20 +296,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 4,
+      "cappedMeanMs": 3,
       "searchMs": [
+        3,
         4,
-        5,
         3,
         3,
         3
       ],
       "wholeMs": [
-        102,
-        103,
         99,
-        101,
-        103
+        105,
+        100,
+        100,
+        98
       ]
     },
     {
@@ -1193,20 +319,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 34,
+      "cappedMeanMs": 31,
       "searchMs": [
-        15,
+        14,
         18,
-        30,
-        46,
-        59
+        28,
+        44,
+        52
       ],
       "wholeMs": [
+        111,
         116,
-        121,
-        131,
-        147,
-        156
+        124,
+        141,
+        149
       ]
     },
     {
@@ -1218,18 +344,18 @@
       "runs": 5,
       "cappedMeanMs": 15,
       "searchMs": [
-        16,
+        15,
         3,
         19,
         29,
         9
       ],
       "wholeMs": [
-        119,
-        107,
-        123,
-        129,
-        110
+        111,
+        100,
+        128,
+        137,
+        112
       ]
     },
     {
@@ -1239,20 +365,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 43,
+      "cappedMeanMs": 40,
       "searchMs": [
-        51,
-        19,
-        68,
-        47,
-        28
+        48,
+        17,
+        66,
+        42,
+        26
       ],
       "wholeMs": [
-        154,
-        121,
-        168,
-        152,
-        132
+        151,
+        115,
+        162,
+        138,
+        123
       ]
     },
     {
@@ -1262,20 +388,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 41,
+      "cappedMeanMs": 39,
       "searchMs": [
-        54,
-        31,
-        14,
+        51,
+        26,
+        13,
         48,
-        59
+        55
       ],
       "wholeMs": [
-        156,
-        136,
-        116,
+        147,
+        122,
+        108,
         149,
-        161
+        156
       ]
     },
     {
@@ -1285,20 +411,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 35,
+      "cappedMeanMs": 31,
       "searchMs": [
-        42,
-        15,
-        70,
-        21,
-        26
+        40,
+        14,
+        56,
+        19,
+        24
       ],
       "wholeMs": [
-        151,
-        129,
-        181,
-        131,
-        128
+        134,
+        110,
+        153,
+        119,
+        120
       ]
     },
     {
@@ -1308,20 +434,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 33,
+      "cappedMeanMs": 31,
       "searchMs": [
-        69,
-        33,
-        33,
-        19,
-        13
+        62,
+        31,
+        36,
+        16,
+        10
       ],
       "wholeMs": [
-        168,
-        137,
-        132,
-        125,
-        120
+        159,
+        126,
+        133,
+        113,
+        106
       ]
     },
     {
@@ -1331,20 +457,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 17,
+      "cappedMeanMs": 16,
       "searchMs": [
-        11,
-        6,
+        7,
+        5,
         16,
-        18,
-        36
+        16,
+        35
       ],
       "wholeMs": [
-        115,
+        104,
+        99,
+        112,
         111,
-        118,
-        125,
-        142
+        129
       ]
     },
     {
@@ -1354,20 +480,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 31,
+      "cappedMeanMs": 29,
       "searchMs": [
         17,
-        11,
-        30,
-        68,
-        29
+        10,
+        27,
+        62,
+        27
       ],
       "wholeMs": [
-        117,
+        113,
         109,
-        131,
-        168,
-        128
+        122,
+        161,
+        122
       ]
     },
     {
@@ -1377,20 +503,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 27,
+      "cappedMeanMs": 25,
       "searchMs": [
-        47,
-        5,
-        56,
-        21,
+        44,
+        4,
+        49,
+        19,
         7
       ],
       "wholeMs": [
-        152,
-        117,
-        162,
-        124,
-        109
+        143,
+        103,
+        146,
+        120,
+        115
       ]
     },
     {
@@ -1400,20 +526,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 6,
+      "cappedMeanMs": 5,
       "searchMs": [
         8,
         3,
-        7,
+        6,
         3,
-        7
+        6
       ],
       "wholeMs": [
-        106,
-        104,
-        107,
-        103,
-        109
+        119,
+        108,
+        102,
+        99,
+        104
       ]
     },
     {
@@ -1423,20 +549,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 18,
+      "cappedMeanMs": 17,
       "searchMs": [
-        8,
-        18,
-        11,
+        7,
+        17,
+        10,
         8,
         43
       ],
       "wholeMs": [
-        107,
-        121,
-        112,
-        110,
-        140
+        104,
+        113,
+        106,
+        105,
+        137
       ]
     },
     {
@@ -1446,20 +572,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 19,
+      "cappedMeanMs": 17,
       "searchMs": [
-        6,
-        11,
-        28,
-        26,
-        25
+        5,
+        10,
+        23,
+        25,
+        24
       ],
       "wholeMs": [
-        109,
-        114,
-        128,
-        131,
-        124
+        103,
+        108,
+        119,
+        120,
+        119
       ]
     },
     {
@@ -1469,20 +595,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 19,
+      "cappedMeanMs": 18,
       "searchMs": [
-        24,
+        23,
         16,
-        34,
-        9,
+        32,
+        8,
         12
       ],
       "wholeMs": [
-        129,
-        120,
-        133,
+        119,
+        115,
+        132,
         106,
-        107
+        109
       ]
     },
     {
@@ -1492,20 +618,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 15,
+      "cappedMeanMs": 14,
       "searchMs": [
-        24,
-        23,
-        13,
+        22,
+        21,
+        12,
         3,
-        12
+        11
       ],
       "wholeMs": [
-        121,
-        123,
-        126,
+        120,
+        118,
         107,
-        116
+        108,
+        115
       ]
     },
     {
@@ -1515,20 +641,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 16,
+      "cappedMeanMs": 14,
       "searchMs": [
-        23,
-        24,
-        11,
-        15,
+        22,
+        22,
+        10,
+        13,
         5
       ],
       "wholeMs": [
-        127,
-        130,
-        110,
-        122,
-        107
+        119,
+        120,
+        108,
+        109,
+        105
       ]
     },
     {
@@ -1538,20 +664,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 31,
+      "cappedMeanMs": 27,
       "searchMs": [
         11,
-        20,
-        48,
-        54,
-        22
+        18,
+        42,
+        47,
+        19
       ],
       "wholeMs": [
-        111,
-        122,
-        149,
-        159,
-        127
+        107,
+        115,
+        138,
+        143,
+        118
       ]
     },
     {
@@ -1561,20 +687,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 120,
+      "cappedMeanMs": 104,
       "searchMs": [
-        98,
-        134,
-        65,
-        83,
-        219
+        90,
+        108,
+        53,
+        74,
+        193
       ],
       "wholeMs": [
-        199,
-        240,
-        174,
-        199,
-        327
+        185,
+        204,
+        150,
+        170,
+        293
       ]
     },
     {
@@ -1584,20 +710,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 57,
+      "cappedMeanMs": 54,
       "searchMs": [
         20,
-        33,
+        35,
+        59,
         61,
-        70,
-        102
+        96
       ],
       "wholeMs": [
-        121,
-        136,
-        160,
-        183,
-        210
+        119,
+        142,
+        169,
+        158,
+        197
       ]
     },
     {
@@ -1607,20 +733,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 64,
+      "cappedMeanMs": 58,
       "searchMs": [
-        40,
-        63,
-        113,
-        73,
-        32
+        35,
+        58,
+        104,
+        64,
+        30
       ],
       "wholeMs": [
-        140,
-        166,
-        213,
-        173,
-        138
+        134,
+        155,
+        198,
+        160,
+        128
       ]
     },
     {
@@ -1630,20 +756,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 127,
+      "cappedMeanMs": 110,
       "searchMs": [
-        114,
-        23,
-        230,
-        71,
-        198
+        94,
+        21,
+        197,
+        61,
+        176
       ],
       "wholeMs": [
-        219,
-        130,
-        333,
-        176,
-        305
+        189,
+        118,
+        293,
+        156,
+        271
       ]
     },
     {
@@ -1653,20 +779,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 56,
+      "cappedMeanMs": 52,
       "searchMs": [
-        59,
-        96,
-        34,
-        52,
-        41
+        56,
+        89,
+        29,
+        47,
+        37
       ],
       "wholeMs": [
-        162,
-        198,
-        137,
-        158,
-        145
+        153,
+        186,
+        126,
+        144,
+        133
       ]
     },
     {
@@ -1679,15 +805,15 @@
       "cappedMeanMs": 30,
       "searchMs": [
         21,
-        54,
+        57,
         8,
         22,
-        44
+        42
       ],
       "wholeMs": [
-        121,
-        147,
-        102,
+        118,
+        152,
+        103,
         117,
         138
       ]
@@ -1699,20 +825,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 86,
+      "cappedMeanMs": 82,
       "searchMs": [
-        128,
+        120,
         36,
-        131,
-        47,
-        87
+        125,
+        45,
+        84
       ],
       "wholeMs": [
-        223,
+        216,
         132,
-        225,
+        221,
         142,
-        179
+        183
       ]
     },
     {
@@ -1722,20 +848,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 54,
+      "cappedMeanMs": 55,
       "searchMs": [
         9,
-        71,
-        44,
+        77,
+        42,
         86,
-        62
+        61
       ],
       "wholeMs": [
-        103,
-        164,
-        139,
-        182,
-        155
+        114,
+        189,
+        144,
+        185,
+        156
       ]
     },
     {
@@ -1750,15 +876,1763 @@
         2,
         8,
         5,
-        6,
-        15
+        5,
+        14
       ],
       "wholeMs": [
-        95,
-        100,
-        98,
-        100,
-        109
+        97,
+        105,
+        102,
+        101,
+        111
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "ALLOC#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "ALLOC#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 3,
+      "runs": 5,
+      "cappedMeanMs": 9865,
+      "searchMs": [
+        9661,
+        null,
+        9871,
+        null,
+        9793
+      ],
+      "wholeMs": [
+        9661,
+        10000,
+        9871,
+        10000,
+        9793
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#2",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BINOP#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BINOP#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 1,
+      "runs": 5,
+      "cappedMeanMs": 9968,
+      "searchMs": [
+        9842,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        9842,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BNZ#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BNZ#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 2,
+      "runs": 5,
+      "cappedMeanMs": 9898,
+      "searchMs": [
+        9997,
+        null,
+        null,
+        9493,
+        null
+      ],
+      "wholeMs": [
+        9997,
+        10000,
+        10000,
+        9493,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 4,
+      "runs": 5,
+      "cappedMeanMs": 9526,
+      "searchMs": [
+        9461,
+        9331,
+        9285,
+        null,
+        9553
+      ],
+      "wholeMs": [
+        9461,
+        9331,
+        9285,
+        10000,
+        9553
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#2",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 2,
+      "runs": 5,
+      "cappedMeanMs": 9681,
+      "searchMs": [
+        9439,
+        null,
+        null,
+        null,
+        8964
+      ],
+      "wholeMs": [
+        9439,
+        10000,
+        10000,
+        10000,
+        8964
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#3",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 8198,
+      "searchMs": [
+        9475,
+        9304,
+        8840,
+        3495,
+        9877
+      ],
+      "wholeMs": [
+        9475,
+        9304,
+        8840,
+        3495,
+        9877
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "JUMP#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "JUMP#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 3,
+      "runs": 5,
+      "cappedMeanMs": 8272,
+      "searchMs": [
+        null,
+        8868,
+        2766,
+        9725,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        8868,
+        2766,
+        9725,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#2",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MLAB#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MOV#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 1,
+      "runs": 5,
+      "cappedMeanMs": 9980,
+      "searchMs": [
+        null,
+        null,
+        null,
+        9900,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        9900,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MSIZE#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MSIZE#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "NOOP#0",
+      "strategy": "crush-fuzz",
+      "revealed": true,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 0,
+      "searchMs": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "wholeMs": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PGETOFF#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PSETOFF#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PSETOFF#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#1",
+      "strategy": "crush-fuzz",
+      "revealed": true,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 0,
+      "searchMs": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "wholeMs": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#2",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#2",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#3",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#4",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#0",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#1",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#2",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 1,
+      "runs": 5,
+      "cappedMeanMs": 9976,
+      "searchMs": [
+        null,
+        null,
+        9878,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        9878,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#3",
+      "strategy": "crush-fuzz",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "ALLOC#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10101,
+        10110,
+        10110,
+        10106,
+        10099
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "ALLOC#1",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10111,
+        10110,
+        10113,
+        10097,
+        10099
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10098,
+        10099,
+        10101,
+        10098,
+        10107
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#1",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 27,
+      "searchMs": [
+        34,
+        48,
+        37,
+        4,
+        10
+      ],
+      "wholeMs": [
+        136,
+        150,
+        134,
+        99,
+        106
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#2",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10099,
+        10096,
+        10100,
+        10100,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BINOP#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10105,
+        10106,
+        10110,
+        10096,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BINOP#1",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 4,
+      "runs": 5,
+      "cappedMeanMs": 5682,
+      "searchMs": [
+        205,
+        null,
+        7762,
+        7652,
+        2791
+      ],
+      "wholeMs": [
+        303,
+        10101,
+        7859,
+        7748,
+        2889
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BNZ#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10095,
+        10097,
+        10096,
+        10097,
+        10101
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BNZ#1",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 54,
+      "searchMs": [
+        28,
+        126,
+        22,
+        58,
+        34
+      ],
+      "wholeMs": [
+        125,
+        225,
+        119,
+        155,
+        131
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 2446,
+      "searchMs": [
+        2138,
+        24,
+        113,
+        8197,
+        1756
+      ],
+      "wholeMs": [
+        2234,
+        120,
+        211,
+        8307,
+        1851
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#1",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 1,
+      "runs": 5,
+      "cappedMeanMs": 9604,
+      "searchMs": [
+        null,
+        null,
+        null,
+        8018,
+        null
+      ],
+      "wholeMs": [
+        10098,
+        10100,
+        10098,
+        8116,
+        10099
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#2",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 231,
+      "searchMs": [
+        279,
+        303,
+        265,
+        198,
+        108
+      ],
+      "wholeMs": [
+        379,
+        399,
+        361,
+        297,
+        210
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#3",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 231,
+      "searchMs": [
+        570,
+        143,
+        295,
+        106,
+        39
+      ],
+      "wholeMs": [
+        668,
+        240,
+        390,
+        205,
+        138
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "JUMP#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 1585,
+      "searchMs": [
+        61,
+        600,
+        1363,
+        448,
+        5453
+      ],
+      "wholeMs": [
+        161,
+        696,
+        1461,
+        544,
+        5560
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "JUMP#1",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 4,
+      "runs": 5,
+      "cappedMeanMs": 4343,
+      "searchMs": [
+        2076,
+        204,
+        8231,
+        null,
+        1203
+      ],
+      "wholeMs": [
+        2177,
+        301,
+        8326,
+        10097,
+        1299
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 4,
+      "runs": 5,
+      "cappedMeanMs": 4266,
+      "searchMs": [
+        null,
+        2002,
+        2765,
+        5176,
+        1385
+      ],
+      "wholeMs": [
+        10100,
+        2099,
+        2872,
+        5271,
+        1481
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#1",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10097,
+        10106,
+        10119,
+        10115,
+        10108
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#2",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 3,
+      "runs": 5,
+      "cappedMeanMs": 4939,
+      "searchMs": [
+        null,
+        2420,
+        308,
+        1969,
+        null
+      ],
+      "wholeMs": [
+        10101,
+        2517,
+        403,
+        2066,
+        10107
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MLAB#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10098,
+        10097,
+        10098,
+        10103,
+        10102
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MOV#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 1578,
+      "searchMs": [
+        2026,
+        3134,
+        63,
+        1955,
+        711
+      ],
+      "wholeMs": [
+        2128,
+        3234,
+        159,
+        2050,
+        806
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MSIZE#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10096,
+        10097,
+        10097,
+        10098,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MSIZE#1",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10097,
+        10108,
+        10101,
+        10098,
+        10104
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "NOOP#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": true,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 0,
+      "searchMs": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "wholeMs": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PGETOFF#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10106,
+        10100,
+        10097,
+        10098,
+        10099
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PSETOFF#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10097,
+        10099,
+        10096,
+        10097,
+        10096
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PSETOFF#1",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10099,
+        10096,
+        10098,
+        10096,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10096,
+        10097,
+        10097,
+        10100,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#1",
+      "strategy": "FuzzChick+seeds",
+      "revealed": true,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 0,
+      "searchMs": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "wholeMs": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#2",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10099,
+        10103,
+        10097,
+        10098,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 1478,
+      "searchMs": [
+        430,
+        1707,
+        50,
+        4344,
+        859
+      ],
+      "wholeMs": [
+        524,
+        1805,
+        159,
+        4450,
+        957
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#1",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 1489,
+      "searchMs": [
+        659,
+        500,
+        5666,
+        487,
+        132
+      ],
+      "wholeMs": [
+        759,
+        595,
+        5761,
+        584,
+        230
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#2",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10102,
+        10095,
+        10096,
+        10101,
+        10097
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#3",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10097,
+        10098,
+        10096,
+        10097,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#4",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10096,
+        10097,
+        10100,
+        10098,
+        10103
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#0",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 2919,
+      "searchMs": [
+        3346,
+        578,
+        1978,
+        4230,
+        4463
+      ],
+      "wholeMs": [
+        3444,
+        678,
+        2084,
+        4326,
+        4560
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#1",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10106,
+        10099,
+        10100,
+        10105,
+        10095
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#2",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 2876,
+      "searchMs": [
+        11,
+        7557,
+        4036,
+        2663,
+        111
+      ],
+      "wholeMs": [
+        109,
+        7655,
+        4133,
+        2759,
+        209
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#3",
+      "strategy": "FuzzChick+seeds",
+      "revealed": false,
+      "found": 5,
+      "runs": 5,
+      "cappedMeanMs": 164,
+      "searchMs": [
+        261,
+        280,
+        77,
+        73,
+        127
+      ],
+      "wholeMs": [
+        357,
+        376,
+        174,
+        172,
+        227
       ]
     },
     {
@@ -1777,11 +2651,11 @@
         null
       ],
       "wholeMs": [
-        10097,
-        10101,
-        10107,
-        10112,
-        10103
+        10099,
+        10104,
+        10109,
+        10109,
+        10102
       ]
     },
     {
@@ -1800,11 +2674,11 @@
         null
       ],
       "wholeMs": [
-        10107,
-        10098,
-        10101,
-        10100,
-        10106
+        10106,
+        10104,
+        10099,
+        10097,
+        10096
       ]
     },
     {
@@ -1814,20 +2688,20 @@
       "revealed": false,
       "found": 1,
       "runs": 5,
-      "cappedMeanMs": 9276,
+      "cappedMeanMs": 9165,
       "searchMs": [
         null,
         null,
         null,
         null,
-        6378
+        5824
       ],
       "wholeMs": [
-        10107,
-        10106,
-        10103,
         10101,
-        6479
+        10100,
+        10099,
+        10096,
+        5922
       ]
     },
     {
@@ -1837,20 +2711,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 67,
+      "cappedMeanMs": 64,
       "searchMs": [
-        38,
-        91,
-        33,
-        38,
-        137
+        41,
+        82,
+        30,
+        36,
+        129
       ],
       "wholeMs": [
-        140,
-        207,
-        145,
-        143,
-        240
+        150,
+        183,
+        128,
+        132,
+        226
       ]
     },
     {
@@ -1860,20 +2734,20 @@
       "revealed": false,
       "found": 1,
       "runs": 5,
-      "cappedMeanMs": 9957,
+      "cappedMeanMs": 9649,
       "searchMs": [
         null,
         null,
         null,
-        9783,
+        8245,
         null
       ],
       "wholeMs": [
-        10103,
-        10102,
-        10108,
-        9893,
-        10108
+        10096,
+        10096,
+        10099,
+        8342,
+        10098
       ]
     },
     {
@@ -1883,20 +2757,20 @@
       "revealed": false,
       "found": 1,
       "runs": 5,
-      "cappedMeanMs": 8053,
+      "cappedMeanMs": 8046,
       "searchMs": [
         null,
-        265,
+        232,
         null,
         null,
         null
       ],
       "wholeMs": [
+        10100,
+        330,
         10109,
-        369,
-        10114,
-        10106,
-        10102
+        10115,
+        10100
       ]
     },
     {
@@ -1915,11 +2789,11 @@
         null
       ],
       "wholeMs": [
-        10106,
-        10103,
-        10104,
-        10103,
-        10104
+        10096,
+        10099,
+        10099,
+        10099,
+        10103
       ]
     },
     {
@@ -1938,11 +2812,11 @@
         null
       ],
       "wholeMs": [
-        10103,
-        10098,
-        10103,
-        10109,
-        10104
+        10099,
+        10096,
+        10099,
+        10101,
+        10097
       ]
     },
     {
@@ -1952,20 +2826,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 30,
+      "cappedMeanMs": 27,
       "searchMs": [
-        77,
+        69,
         3,
-        47,
-        14,
+        43,
+        13,
         7
       ],
       "wholeMs": [
-        183,
-        109,
-        154,
-        123,
-        117
+        166,
+        101,
+        140,
+        110,
+        104
       ]
     },
     {
@@ -1984,11 +2858,11 @@
         null
       ],
       "wholeMs": [
-        10105,
-        10106,
-        10106,
-        10101,
-        10109
+        10099,
+        10097,
+        10098,
+        10097,
+        10094
       ]
     },
     {
@@ -1998,20 +2872,20 @@
       "revealed": false,
       "found": 3,
       "runs": 5,
-      "cappedMeanMs": 4530,
+      "cappedMeanMs": 4467,
       "searchMs": [
-        1333,
-        323,
-        995,
+        1176,
+        273,
+        886,
         null,
         null
       ],
       "wholeMs": [
-        1436,
-        434,
-        1105,
-        10104,
-        10103
+        1272,
+        368,
+        984,
+        10101,
+        10116
       ]
     },
     {
@@ -2021,20 +2895,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 745,
+      "cappedMeanMs": 643,
       "searchMs": [
-        751,
-        905,
-        1198,
-        420,
-        449
+        615,
+        754,
+        1062,
+        373,
+        409
       ],
       "wholeMs": [
-        854,
-        1022,
-        1306,
-        524,
-        554
+        722,
+        853,
+        1159,
+        469,
+        503
       ]
     },
     {
@@ -2044,20 +2918,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 76,
+      "cappedMeanMs": 69,
       "searchMs": [
-        52,
-        235,
-        35,
-        19,
-        38
+        49,
+        213,
+        32,
+        17,
+        35
       ],
       "wholeMs": [
-        158,
-        341,
-        141,
-        126,
-        145
+        150,
+        314,
+        128,
+        115,
+        132
       ]
     },
     {
@@ -2067,20 +2941,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 38,
+      "cappedMeanMs": 35,
       "searchMs": [
-        37,
-        59,
-        12,
-        44,
-        39
+        38,
+        62,
+        11,
+        36,
+        29
       ],
       "wholeMs": [
-        142,
-        165,
-        119,
-        149,
-        165
+        137,
+        179,
+        136,
+        133,
+        127
       ]
     },
     {
@@ -2090,20 +2964,20 @@
       "revealed": false,
       "found": 1,
       "runs": 5,
-      "cappedMeanMs": 9047,
+      "cappedMeanMs": 8913,
       "searchMs": [
-        5235,
+        4565,
         null,
         null,
         null,
         null
       ],
       "wholeMs": [
-        5358,
-        10105,
-        10107,
-        10105,
-        10103
+        4661,
+        10099,
+        10109,
+        10108,
+        10097
       ]
     },
     {
@@ -2122,11 +2996,11 @@
         null
       ],
       "wholeMs": [
+        10101,
         10102,
-        10110,
-        10103,
-        10103,
-        10106
+        10097,
+        10096,
+        10099
       ]
     },
     {
@@ -2145,11 +3019,11 @@
         null
       ],
       "wholeMs": [
-        10104,
-        10103,
-        10107,
-        10104,
-        10107
+        10097,
+        10098,
+        10100,
+        10099,
+        10098
       ]
     },
     {
@@ -2159,19 +3033,19 @@
       "revealed": false,
       "found": 1,
       "runs": 5,
-      "cappedMeanMs": 8091,
+      "cappedMeanMs": 8092,
       "searchMs": [
         null,
         null,
-        457,
+        462,
         null,
         null
       ],
       "wholeMs": [
-        10095,
-        10096,
-        550,
-        10093,
+        10097,
+        10098,
+        561,
+        10098,
         10096
       ]
     },
@@ -2191,10 +3065,10 @@
         null
       ],
       "wholeMs": [
-        10096,
         10097,
-        10094,
+        10103,
         10096,
+        10100,
         10098
       ]
     },
@@ -2205,20 +3079,20 @@
       "revealed": false,
       "found": 2,
       "runs": 5,
-      "cappedMeanMs": 6015,
+      "cappedMeanMs": 6014,
       "searchMs": [
-        47,
+        44,
         null,
         null,
-        28,
+        27,
         null
       ],
       "wholeMs": [
-        142,
-        10095,
+        143,
         10096,
-        125,
-        10096
+        10098,
+        124,
+        10098
       ]
     },
     {
@@ -2237,11 +3111,11 @@
         null
       ],
       "wholeMs": [
-        10093,
-        10095,
-        10096,
-        10092,
-        10094
+        10098,
+        10097,
+        10105,
+        10097,
+        10098
       ]
     },
     {
@@ -2260,11 +3134,11 @@
         null
       ],
       "wholeMs": [
-        10093,
-        10093,
-        10093,
-        10093,
-        10095
+        10097,
+        10099,
+        10102,
+        10100,
+        10097
       ]
     },
     {
@@ -2279,15 +3153,15 @@
         3,
         19,
         9,
-        10,
+        11,
         8
       ],
       "wholeMs": [
-        96,
+        100,
+        116,
+        107,
         115,
-        101,
-        104,
-        101
+        120
       ]
     },
     {
@@ -2297,20 +3171,20 @@
       "revealed": false,
       "found": 1,
       "runs": 5,
-      "cappedMeanMs": 8398,
+      "cappedMeanMs": 8391,
       "searchMs": [
         null,
         null,
-        1991,
+        1956,
         null,
         null
       ],
       "wholeMs": [
-        10096,
-        10092,
-        2084,
-        10095,
-        10095
+        10116,
+        10099,
+        2052,
+        10098,
+        10099
       ]
     },
     {
@@ -2320,20 +3194,20 @@
       "revealed": false,
       "found": 2,
       "runs": 5,
-      "cappedMeanMs": 7527,
+      "cappedMeanMs": 7545,
       "searchMs": [
-        5670,
-        1967,
+        5695,
+        2032,
         null,
         null,
         null
       ],
       "wholeMs": [
-        5764,
-        2059,
-        10093,
-        10093,
-        10093
+        5791,
+        2128,
+        10097,
+        10098,
+        10097
       ]
     },
     {
@@ -2343,20 +3217,20 @@
       "revealed": false,
       "found": 3,
       "runs": 5,
-      "cappedMeanMs": 8406,
+      "cappedMeanMs": 8438,
       "searchMs": [
         null,
         null,
-        8737,
-        8470,
-        4821
+        8838,
+        8504,
+        4846
       ],
       "wholeMs": [
-        10096,
-        10094,
-        8829,
-        8566,
-        4916
+        10099,
+        10100,
+        8940,
+        8617,
+        4943
       ]
     },
     {
@@ -2375,11 +3249,11 @@
         null
       ],
       "wholeMs": [
-        10096,
-        10096,
-        10096,
         10098,
-        10095
+        10099,
+        10097,
+        10097,
+        10099
       ]
     },
     {
@@ -2389,20 +3263,20 @@
       "revealed": false,
       "found": 4,
       "runs": 5,
-      "cappedMeanMs": 4746,
+      "cappedMeanMs": 4738,
       "searchMs": [
-        5522,
-        457,
-        2936,
-        4817,
+        5493,
+        485,
+        2937,
+        4777,
         null
       ],
       "wholeMs": [
-        5620,
-        549,
-        3029,
-        4909,
-        10095
+        5589,
+        582,
+        3047,
+        4873,
+        10098
       ]
     },
     {
@@ -2422,10 +3296,10 @@
       ],
       "wholeMs": [
         10099,
-        10093,
-        10099,
-        10094,
-        10094
+        10095,
+        10098,
+        10101,
+        10104
       ]
     },
     {
@@ -2444,11 +3318,11 @@
         null
       ],
       "wholeMs": [
-        10094,
-        10095,
-        10095,
-        10096,
-        10091
+        10100,
+        10097,
+        10097,
+        10099,
+        10096
       ]
     },
     {
@@ -2458,71 +3332,25 @@
       "revealed": false,
       "found": 1,
       "runs": 5,
-      "cappedMeanMs": 8822,
+      "cappedMeanMs": 8793,
       "searchMs": [
         null,
         null,
-        4109,
+        3965,
         null,
         null
       ],
       "wholeMs": [
-        10100,
-        10096,
-        4207,
+        10099,
         10097,
-        10094
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#2",
-      "strategy": "FuzzChick",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10097,
-        10100,
-        10101,
-        10096,
-        10101
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#3",
-      "strategy": "FuzzChick",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10095,
+        4061,
         10104,
-        10103,
-        10096,
-        10101
+        10098
       ]
     },
     {
       "workload": "register",
-      "bug": "UPGRADE#4",
+      "bug": "UPGRADE#2",
       "strategy": "FuzzChick",
       "revealed": false,
       "found": 0,
@@ -2536,80 +3364,126 @@
         null
       ],
       "wholeMs": [
-        10099,
-        10101,
-        10109,
+        10098,
+        10094,
         10097,
-        10101
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#0",
-      "strategy": "FuzzChick",
-      "revealed": false,
-      "found": 4,
-      "runs": 5,
-      "cappedMeanMs": 3006,
-      "searchMs": [
-        1515,
-        246,
-        3057,
-        213,
-        null
-      ],
-      "wholeMs": [
-        1617,
-        341,
-        3152,
-        313,
-        10096
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#1",
-      "strategy": "FuzzChick",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10096,
-        10103,
-        10101,
-        10097,
-        10099
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#2",
-      "strategy": "FuzzChick",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10100,
-        10092,
         10102,
-        10094,
-        10100
+        10122
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#3",
+      "strategy": "FuzzChick",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10098,
+        10099,
+        10100,
+        10098,
+        10097
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#4",
+      "strategy": "FuzzChick",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10097,
+        10097,
+        10096,
+        10099,
+        10104
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#0",
+      "strategy": "FuzzChick",
+      "revealed": false,
+      "found": 4,
+      "runs": 5,
+      "cappedMeanMs": 2991,
+      "searchMs": [
+        1426,
+        245,
+        3070,
+        216,
+        null
+      ],
+      "wholeMs": [
+        1521,
+        341,
+        3167,
+        314,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#1",
+      "strategy": "FuzzChick",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10097,
+        10096,
+        10099,
+        10102,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#2",
+      "strategy": "FuzzChick",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10095,
+        10099,
+        10109,
+        10101,
+        10098
       ]
     },
     {
@@ -2619,26 +3493,26 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 2501,
+      "cappedMeanMs": 2405,
       "searchMs": [
-        236,
-        424,
-        3778,
-        369,
-        7700
+        238,
+        419,
+        3676,
+        375,
+        7318
       ],
       "wholeMs": [
-        331,
-        519,
-        3872,
-        464,
-        7795
+        339,
+        522,
+        3772,
+        472,
+        7419
       ]
     },
     {
       "workload": "register",
       "bug": "ALLOC#0",
-      "strategy": "FuzzChick+seeds",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
       "found": 0,
       "runs": 5,
@@ -2651,1897 +3525,149 @@
         null
       ],
       "wholeMs": [
-        10094,
-        10095,
-        10094,
-        10096,
-        10096
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "ALLOC#1",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10096,
-        10095,
-        10093,
-        10094,
-        10101
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10103,
-        10095,
-        10096,
-        10092,
-        10097
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#1",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 26,
-      "searchMs": [
-        33,
-        47,
-        37,
-        4,
-        10
-      ],
-      "wholeMs": [
-        127,
-        143,
-        130,
-        99,
-        103
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#2",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10091,
-        10101,
-        10092,
-        10096,
-        10096
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BINOP#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10094,
-        10100,
-        10097,
-        10093,
-        10094
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BINOP#1",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 4,
-      "runs": 5,
-      "cappedMeanMs": 5629,
-      "searchMs": [
-        217,
-        null,
-        7481,
-        7729,
-        2716
-      ],
-      "wholeMs": [
-        313,
-        10103,
-        7574,
-        7823,
-        2808
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BNZ#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10096,
-        10095,
-        10095,
-        10091,
-        10093
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BNZ#1",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 52,
-      "searchMs": [
-        28,
-        120,
-        22,
-        58,
-        34
-      ],
-      "wholeMs": [
-        125,
-        213,
-        115,
-        154,
-        128
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 2444,
-      "searchMs": [
-        2168,
-        25,
-        109,
-        8148,
-        1769
-      ],
-      "wholeMs": [
-        2265,
-        121,
-        205,
-        8243,
-        1865
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#1",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 1,
-      "runs": 5,
-      "cappedMeanMs": 9651,
-      "searchMs": [
-        null,
-        null,
-        null,
-        8254,
-        null
-      ],
-      "wholeMs": [
-        10098,
-        10105,
-        10099,
-        8347,
-        10094
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#2",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 228,
-      "searchMs": [
-        281,
-        300,
-        262,
-        189,
-        110
-      ],
-      "wholeMs": [
-        377,
-        391,
-        357,
-        280,
-        206
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#3",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 233,
-      "searchMs": [
-        583,
-        147,
-        288,
-        107,
-        38
-      ],
-      "wholeMs": [
-        676,
-        241,
-        383,
-        199,
-        129
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "JUMP#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 1568,
-      "searchMs": [
-        61,
-        594,
-        1364,
-        415,
-        5407
-      ],
-      "wholeMs": [
-        156,
-        689,
-        1458,
-        510,
-        5500
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "JUMP#1",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 4,
-      "runs": 5,
-      "cappedMeanMs": 4405,
-      "searchMs": [
-        2084,
-        206,
-        8487,
-        null,
-        1248
-      ],
-      "wholeMs": [
-        2179,
-        300,
-        8581,
-        10098,
-        1350
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "LOAD#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 4,
-      "runs": 5,
-      "cappedMeanMs": 4276,
-      "searchMs": [
-        null,
-        2027,
-        2806,
-        5187,
-        1360
-      ],
-      "wholeMs": [
-        10091,
-        2121,
-        2900,
-        5280,
-        1456
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "LOAD#1",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10094,
-        10098,
-        10098,
-        10094,
-        10096
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "LOAD#2",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 3,
-      "runs": 5,
-      "cappedMeanMs": 4949,
-      "searchMs": [
-        null,
-        2487,
-        304,
-        1955,
-        null
-      ],
-      "wholeMs": [
-        10096,
-        2578,
-        400,
-        2049,
-        10097
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MLAB#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10093,
-        10096,
-        10098,
-        10103,
-        10099
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MOV#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 1581,
-      "searchMs": [
-        1981,
-        3101,
-        63,
-        2012,
-        749
-      ],
-      "wholeMs": [
-        2076,
-        3195,
-        156,
-        2106,
-        842
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MSIZE#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10098,
-        10150,
-        10094,
-        10093,
-        10096
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MSIZE#1",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10094,
-        10093,
-        10096,
-        10105,
-        10095
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "NOOP#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": true,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 0,
-      "searchMs": [
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "wholeMs": [
-        0,
-        0,
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "PGETOFF#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10095,
-        10095,
-        10094,
-        10094,
-        10096
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "PSETOFF#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10097,
-        10095,
-        10097,
-        10094,
-        10095
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "PSETOFF#1",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10094,
-        10098,
-        10103,
-        10097,
-        10094
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "STORE#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10094,
-        10093,
-        10156,
-        10096,
-        10095
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "STORE#1",
-      "strategy": "FuzzChick+seeds",
-      "revealed": true,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 0,
-      "searchMs": [
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "wholeMs": [
-        0,
-        0,
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "STORE#2",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10096,
-        10093,
-        10094,
-        10094,
-        10097
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 1469,
-      "searchMs": [
-        434,
-        1677,
-        47,
-        4357,
-        830
-      ],
-      "wholeMs": [
-        530,
-        1780,
-        141,
-        4453,
-        924
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#1",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 1514,
-      "searchMs": [
-        662,
-        495,
-        5800,
-        481,
-        132
-      ],
-      "wholeMs": [
-        755,
-        588,
-        5897,
-        575,
-        225
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#2",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10096,
-        10095,
-        10099,
-        10093,
-        10097
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#3",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10095,
-        10092,
-        10094,
-        10093,
-        10092
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#4",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10096,
-        10093,
-        10092,
-        10096,
-        10095
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#0",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 2919,
-      "searchMs": [
-        3331,
-        541,
-        1950,
-        4192,
-        4580
-      ],
-      "wholeMs": [
-        3431,
-        635,
-        2046,
-        4292,
-        4674
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#1",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10094,
-        10095,
-        10094,
-        10095,
-        10094
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#2",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 2859,
-      "searchMs": [
-        11,
-        7542,
-        4018,
-        2613,
-        111
-      ],
-      "wholeMs": [
-        105,
-        7698,
-        4114,
-        2710,
-        204
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#3",
-      "strategy": "FuzzChick+seeds",
-      "revealed": false,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 167,
-      "searchMs": [
-        260,
-        303,
-        71,
-        74,
-        128
-      ],
-      "wholeMs": [
-        360,
-        397,
-        163,
-        170,
-        231
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "ALLOC#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11329,
-        11332,
-        11336,
-        11333,
-        11357
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "ALLOC#1",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11329,
-        11328,
-        11327,
-        11355,
-        11332
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11333,
-        11334,
-        11329,
-        11335,
-        11337
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#1",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11342,
-        11339,
-        11337,
-        11341,
-        11368
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#2",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11337,
-        11337,
-        11331,
-        11361,
-        11335
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BINOP#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11331,
-        11332,
-        11332,
-        11332,
-        11331
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BINOP#1",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11338,
-        11331,
-        11339,
-        11331,
-        11374
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BNZ#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11328,
-        11329,
-        11328,
-        11346,
-        11337
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BNZ#1",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11328,
+        11343,
         11344,
-        11332,
-        11331,
-        11335
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11334,
-        11333,
-        11331,
-        11337,
-        11369
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#1",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11338,
-        11332,
-        11335,
-        11330,
-        11333
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#2",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11331,
-        11333,
-        11330,
-        11341,
-        11330
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#3",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11329,
-        11332,
-        11329,
-        11329,
-        11332
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "JUMP#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11346,
-        11331,
-        11340,
-        11331,
-        11340
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "JUMP#1",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11328,
-        11333,
-        11335,
+        11342,
         11336,
-        11330
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "LOAD#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11336,
-        11333,
-        11334,
-        11330,
-        11333
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "LOAD#1",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11334,
-        11327,
-        11326,
-        11337,
-        11336
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "LOAD#2",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11331,
-        11335,
-        11332,
-        11334,
-        11334
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MLAB#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11333,
-        11333,
-        11340,
-        11366,
-        11332
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MOV#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11333,
-        11339,
-        11329,
-        11337,
-        11333
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MSIZE#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11360,
-        11331,
-        11336,
-        11334,
-        11336
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MSIZE#1",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11336,
-        11331,
-        11347,
-        11332,
-        11329
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "NOOP#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11328,
-        11372,
-        11328,
-        11333,
-        11337
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "PGETOFF#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11378,
-        11352,
-        11350,
-        11350,
-        11356
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "PSETOFF#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11354,
-        11350,
-        11350,
-        11366,
-        11382
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "PSETOFF#1",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11349,
-        11357,
-        11358,
-        11363,
-        11360
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "STORE#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11371,
-        11363,
-        11358,
-        11379,
-        11351
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "STORE#1",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11348,
-        11335,
-        11356,
-        11332,
-        11340
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "STORE#2",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11331,
-        11329,
-        11334,
-        11337,
-        11333
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11339,
-        11333,
-        11333,
-        11366,
-        11329
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#1",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11329,
-        11334,
-        11333,
-        11356,
-        11329
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#2",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11331,
-        11332,
-        11330,
-        11343,
-        11331
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#3",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11330,
-        11352,
-        11333,
-        11339,
-        11329
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#4",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11336,
-        11335,
-        11340,
-        11340,
-        11333
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#0",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11334,
-        11334,
-        11331,
-        11333,
-        11335
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#1",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11333,
-        11334,
-        11334,
-        11329,
-        11330
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#2",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11346,
-        11331,
-        11343,
-        11366,
-        11336
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#3",
-      "strategy": "Jazzer.js",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11329,
-        11330,
-        11334,
-        11333,
-        11328
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "ALLOC#0",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11331,
-        11326,
-        11337,
-        11333,
-        11334
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "ALLOC#1",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11363,
-        11332,
-        11332,
-        11345,
-        11336
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#0",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11332,
-        11335,
-        11330,
-        11333,
-        11337
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#1",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11334,
-        11332,
-        11341,
-        11332,
-        11332
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#2",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11354,
-        11333,
-        11330,
-        11334,
-        11361
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BINOP#0",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11337,
-        11337,
-        11333,
-        11332,
         11339
       ]
     },
     {
       "workload": "register",
+      "bug": "ALLOC#1",
+      "strategy": "Jazzer.js+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11334,
+        11383,
+        11336,
+        11345,
+        11335
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#0",
+      "strategy": "Jazzer.js+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11342,
+        11333,
+        11329,
+        11339,
+        11333
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#1",
+      "strategy": "Jazzer.js+seeds",
+      "revealed": false,
+      "found": 1,
+      "runs": 5,
+      "cappedMeanMs": 9101,
+      "searchMs": [
+        5503,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        5850,
+        11345,
+        11341,
+        11333,
+        11340
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#2",
+      "strategy": "Jazzer.js+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11332,
+        11332,
+        11335,
+        11333,
+        11337
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BINOP#0",
+      "strategy": "Jazzer.js+seeds",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11376,
+        11333,
+        11333,
+        11346,
+        11350
+      ]
+    },
+    {
+      "workload": "register",
       "bug": "BINOP#1",
       "strategy": "Jazzer.js+seeds",
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 5068,
+      "cappedMeanMs": 2999,
       "searchMs": [
-        4787,
-        5115,
-        4745,
-        5014,
-        5681
+        5168,
+        1681,
+        206,
+        842,
+        7098
       ],
       "wholeMs": [
-        5120,
-        5448,
-        5080,
-        5357,
-        6018
+        5499,
+        2011,
+        542,
+        1174,
+        7434
       ]
     },
     {
@@ -4560,11 +3686,11 @@
         null
       ],
       "wholeMs": [
-        11344,
         11331,
-        11341,
-        11329,
-        11335
+        11384,
+        11340,
+        11335,
+        11339
       ]
     },
     {
@@ -4583,11 +3709,11 @@
         null
       ],
       "wholeMs": [
-        11394,
-        11332,
-        11341,
-        11332,
-        11332
+        11362,
+        11336,
+        11334,
+        11335,
+        11336
       ]
     },
     {
@@ -4595,22 +3721,22 @@
       "bug": "BRET#0",
       "strategy": "Jazzer.js+seeds",
       "revealed": false,
-      "found": 2,
+      "found": 3,
       "runs": 5,
-      "cappedMeanMs": 6470,
+      "cappedMeanMs": 5966,
       "searchMs": [
-        935,
+        400,
         null,
         null,
-        null,
-        1414
+        6645,
+        2786
       ],
       "wholeMs": [
-        1270,
-        11339,
-        11328,
-        11337,
-        1755
+        730,
+        11333,
+        11334,
+        7012,
+        3122
       ]
     },
     {
@@ -4629,11 +3755,11 @@
         null
       ],
       "wholeMs": [
-        11332,
-        11335,
+        11340,
         11334,
-        11337,
-        11335
+        11353,
+        11334,
+        11334
       ]
     },
     {
@@ -4643,20 +3769,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 425,
+      "cappedMeanMs": 648,
       "searchMs": [
-        49,
-        1592,
-        363,
-        74,
-        47
+        2041,
+        427,
+        163,
+        284,
+        327
       ],
       "wholeMs": [
-        383,
-        1926,
-        706,
-        410,
-        378
+        2380,
+        768,
+        499,
+        619,
+        659
       ]
     },
     {
@@ -4675,11 +3801,11 @@
         null
       ],
       "wholeMs": [
-        11336,
-        11348,
-        11340,
+        11339,
+        11339,
+        11344,
         11334,
-        11381
+        11333
       ]
     },
     {
@@ -4698,10 +3824,10 @@
         null
       ],
       "wholeMs": [
-        11335,
-        11335,
-        11347,
         11337,
+        11375,
+        11340,
+        11332,
         11335
       ]
     },
@@ -4710,22 +3836,22 @@
       "bug": "JUMP#1",
       "strategy": "Jazzer.js+seeds",
       "revealed": false,
-      "found": 3,
+      "found": 4,
       "runs": 5,
-      "cappedMeanMs": 7188,
+      "cappedMeanMs": 4899,
       "searchMs": [
-        4615,
+        3997,
+        6710,
         null,
-        7671,
-        null,
-        3652
+        1463,
+        2327
       ],
       "wholeMs": [
-        4947,
-        11337,
-        8013,
-        10661,
-        3990
+        4355,
+        7052,
+        11334,
+        1796,
+        2701
       ]
     },
     {
@@ -4745,10 +3871,10 @@
       ],
       "wholeMs": [
         11334,
-        11328,
-        11349,
-        11342,
-        11335
+        11345,
+        11355,
+        11344,
+        11337
       ]
     },
     {
@@ -4768,10 +3894,10 @@
       ],
       "wholeMs": [
         11338,
-        11356,
-        11333,
-        11346,
-        11336
+        11343,
+        11339,
+        11331,
+        11332
       ]
     },
     {
@@ -4790,11 +3916,11 @@
         null
       ],
       "wholeMs": [
-        11337,
+        11333,
         11340,
-        11336,
-        11338,
-        11346
+        11347,
+        11396,
+        11332
       ]
     },
     {
@@ -4802,22 +3928,22 @@
       "bug": "MLAB#0",
       "strategy": "Jazzer.js+seeds",
       "revealed": false,
-      "found": 5,
+      "found": 4,
       "runs": 5,
-      "cappedMeanMs": 3806,
+      "cappedMeanMs": 3273,
       "searchMs": [
-        118,
-        9752,
-        5264,
-        3428,
-        467
+        911,
+        1538,
+        469,
+        null,
+        3449
       ],
       "wholeMs": [
-        450,
-        10090,
-        5608,
-        3760,
-        799
+        1253,
+        1875,
+        806,
+        11332,
+        3781
       ]
     },
     {
@@ -4827,20 +3953,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 2759,
+      "cappedMeanMs": 1615,
       "searchMs": [
-        2819,
-        1910,
-        2249,
-        1580,
-        5238
+        1269,
+        4158,
+        916,
+        970,
+        763
       ],
       "wholeMs": [
-        3156,
-        2249,
-        2582,
-        1913,
-        5573
+        1613,
+        4491,
+        1253,
+        1303,
+        1096
       ]
     },
     {
@@ -4859,891 +3985,17 @@
         null
       ],
       "wholeMs": [
-        11336,
         11333,
-        11335,
-        11336,
-        11335
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MSIZE#1",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11342,
-        11340,
-        11336,
-        11331,
-        11331
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "NOOP#0",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": true,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 0,
-      "searchMs": [
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "wholeMs": [
-        0,
-        0,
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "PGETOFF#0",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11343,
-        11338,
-        11330,
-        11330,
-        11332
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "PSETOFF#0",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11332,
-        11336,
         11341,
-        11334,
-        11336
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "PSETOFF#1",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11333,
-        11340,
-        11400,
+        11342,
         11335,
         11344
       ]
     },
     {
       "workload": "register",
-      "bug": "STORE#0",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11350,
-        11341,
-        11337,
-        11334,
-        11334
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "STORE#1",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": true,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 0,
-      "searchMs": [
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "wholeMs": [
-        0,
-        0,
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "STORE#2",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11333,
-        11336,
-        11347,
-        11344,
-        11342
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#0",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11339,
-        11363,
-        11333,
-        11344,
-        11338
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#1",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11334,
-        11361,
-        11346,
-        11334,
-        11337
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#2",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11340,
-        11343,
-        11333,
-        11333,
-        11335
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#3",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11339,
-        11336,
-        11370,
-        11343,
-        11334
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "UPGRADE#4",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11361,
-        11348,
-        11332,
-        11333,
-        11331
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#0",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11333,
-        11331,
-        11347,
-        11333,
-        11331
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#1",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11334,
-        11336,
-        11356,
-        11344,
-        11338
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#2",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 910,
-      "searchMs": [
-        1135,
-        845,
-        37,
-        1471,
-        1061
-      ],
-      "wholeMs": [
-        1466,
-        1186,
-        366,
-        1804,
-        1396
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "WRITE#3",
-      "strategy": "Jazzer.js+seeds",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        11328,
-        11329,
-        11329,
-        11329,
-        11334
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "ALLOC#0",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "ALLOC#1",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#0",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#1",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 2,
-      "runs": 5,
-      "cappedMeanMs": 9511,
-      "searchMs": [
-        null,
-        7739,
-        null,
-        9818,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        7739,
-        10000,
-        9818,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BCALL#2",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BINOP#0",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BINOP#1",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 1,
-      "runs": 5,
-      "cappedMeanMs": 9999,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        9995
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        9995
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BNZ#0",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BNZ#1",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 1,
-      "runs": 5,
-      "cappedMeanMs": 9948,
-      "searchMs": [
-        null,
-        null,
-        9742,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        9742,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#0",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 1,
-      "runs": 5,
-      "cappedMeanMs": 9923,
-      "searchMs": [
-        null,
-        9616,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        9616,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#1",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#2",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 2,
-      "runs": 5,
-      "cappedMeanMs": 9893,
-      "searchMs": [
-        9613,
-        null,
-        9854,
-        null,
-        null
-      ],
-      "wholeMs": [
-        9613,
-        10000,
-        9854,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "BRET#3",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 5,
-      "runs": 5,
-      "cappedMeanMs": 9670,
-      "searchMs": [
-        9822,
-        9613,
-        9569,
-        9848,
-        9497
-      ],
-      "wholeMs": [
-        9822,
-        9613,
-        9569,
-        9848,
-        9497
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "JUMP#0",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "JUMP#1",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 3,
-      "runs": 5,
-      "cappedMeanMs": 8896,
-      "searchMs": [
-        5373,
-        9622,
-        9483,
-        null,
-        null
-      ],
-      "wholeMs": [
-        5373,
-        9622,
-        9483,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "LOAD#0",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "LOAD#1",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "LOAD#2",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MLAB#0",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MOV#0",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 2,
-      "runs": 5,
-      "cappedMeanMs": 9779,
-      "searchMs": [
-        9232,
-        null,
-        9665,
-        null,
-        null
-      ],
-      "wholeMs": [
-        9232,
-        10000,
-        9665,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
-      "bug": "MSIZE#0",
-      "strategy": "crush-fuzz",
-      "revealed": false,
-      "found": 0,
-      "runs": 5,
-      "cappedMeanMs": 10000,
-      "searchMs": [
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
-      ]
-    },
-    {
-      "workload": "register",
       "bug": "MSIZE#1",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
       "found": 0,
       "runs": 5,
@@ -5756,17 +4008,17 @@
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
+        11331,
+        11342,
+        11333,
+        11338,
+        11334
       ]
     },
     {
       "workload": "register",
       "bug": "NOOP#0",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": true,
       "found": 5,
       "runs": 5,
@@ -5789,7 +4041,7 @@
     {
       "workload": "register",
       "bug": "PGETOFF#0",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
       "found": 0,
       "runs": 5,
@@ -5802,17 +4054,17 @@
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
+        11333,
+        11335,
+        11349,
+        11344,
+        11339
       ]
     },
     {
       "workload": "register",
       "bug": "PSETOFF#0",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
       "found": 0,
       "runs": 5,
@@ -5825,40 +4077,40 @@
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
+        11332,
+        11340,
+        11333,
+        11338,
+        11334
       ]
     },
     {
       "workload": "register",
       "bug": "PSETOFF#1",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
-      "found": 0,
+      "found": 1,
       "runs": 5,
-      "cappedMeanMs": 10000,
+      "cappedMeanMs": 9620,
       "searchMs": [
-        null,
+        8101,
         null,
         null,
         null,
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
+        8440,
+        11332,
+        11339,
+        11332,
+        11346
       ]
     },
     {
       "workload": "register",
       "bug": "STORE#0",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
       "found": 0,
       "runs": 5,
@@ -5871,17 +4123,17 @@
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
+        11333,
+        11336,
+        11340,
+        11335,
+        11351
       ]
     },
     {
       "workload": "register",
       "bug": "STORE#1",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": true,
       "found": 5,
       "runs": 5,
@@ -5904,7 +4156,7 @@
     {
       "workload": "register",
       "bug": "STORE#2",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
       "found": 0,
       "runs": 5,
@@ -5917,17 +4169,17 @@
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
+        11348,
+        11346,
+        11343,
+        11345,
+        11334
       ]
     },
     {
       "workload": "register",
       "bug": "UPGRADE#0",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
       "found": 0,
       "runs": 5,
@@ -5940,17 +4192,17 @@
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
+        11340,
+        11333,
+        11332,
+        11351,
+        11341
       ]
     },
     {
       "workload": "register",
       "bug": "UPGRADE#1",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
       "found": 0,
       "runs": 5,
@@ -5963,17 +4215,17 @@
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
+        11340,
+        11332,
+        11332,
+        11335,
+        11340
       ]
     },
     {
       "workload": "register",
       "bug": "UPGRADE#2",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
       "found": 0,
       "runs": 5,
@@ -5986,17 +4238,17 @@
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
+        11335,
+        11340,
+        11354,
+        11333,
+        11339
       ]
     },
     {
       "workload": "register",
       "bug": "UPGRADE#3",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
       "found": 0,
       "runs": 5,
@@ -6009,17 +4261,17 @@
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
+        11332,
+        11344,
+        11334,
+        11333,
+        11337
       ]
     },
     {
       "workload": "register",
       "bug": "UPGRADE#4",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
       "found": 0,
       "runs": 5,
@@ -6032,17 +4284,17 @@
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
+        11349,
+        11349,
+        11358,
+        11333,
+        11333
       ]
     },
     {
       "workload": "register",
       "bug": "WRITE#0",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
       "found": 0,
       "runs": 5,
@@ -6055,17 +4307,17 @@
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
+        11337,
+        11339,
+        11338,
+        11336,
+        11336
       ]
     },
     {
       "workload": "register",
       "bug": "WRITE#1",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
       "found": 0,
       "runs": 5,
@@ -6078,57 +4330,1805 @@
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
+        11353,
+        11333,
+        11334,
+        11364,
+        11341
       ]
     },
     {
       "workload": "register",
       "bug": "WRITE#2",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
-      "found": 2,
+      "found": 5,
       "runs": 5,
-      "cappedMeanMs": 9697,
+      "cappedMeanMs": 1511,
       "searchMs": [
-        9724,
-        null,
-        8761,
-        null,
-        null
+        1083,
+        956,
+        39,
+        4471,
+        1007
       ],
       "wholeMs": [
-        9724,
-        10000,
-        8761,
-        10000,
-        10000
+        1416,
+        1291,
+        403,
+        4802,
+        1338
       ]
     },
     {
       "workload": "register",
       "bug": "WRITE#3",
-      "strategy": "crush-fuzz",
+      "strategy": "Jazzer.js+seeds",
       "revealed": false,
-      "found": 1,
+      "found": 0,
       "runs": 5,
-      "cappedMeanMs": 9975,
+      "cappedMeanMs": 10000,
       "searchMs": [
         null,
         null,
-        9873,
+        null,
         null,
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        9873,
-        10000,
-        10000
+        11339,
+        11340,
+        11334,
+        11357,
+        11334
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "ALLOC#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11338,
+        11335,
+        11334,
+        11340,
+        11334
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "ALLOC#1",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11335,
+        11380,
+        11336,
+        11333,
+        11332
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11337,
+        11333,
+        11336,
+        11333,
+        11338
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#1",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11335,
+        11338,
+        11337,
+        11340,
+        11332
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#2",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11332,
+        11377,
+        11342,
+        11348,
+        11334
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BINOP#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11338,
+        11332,
+        11330,
+        11334,
+        11337
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BINOP#1",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11334,
+        11333,
+        11347,
+        11335,
+        11336
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BNZ#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11339,
+        11349,
+        11333,
+        11333,
+        11332
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BNZ#1",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11338,
+        11342,
+        11333,
+        11330,
+        11339
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11332,
+        11331,
+        11333,
+        11331,
+        11334
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#1",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11335,
+        11339,
+        11331,
+        11333,
+        11335
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#2",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11332,
+        11337,
+        11335,
+        11332,
+        11332
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#3",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11329,
+        11331,
+        11339,
+        11331,
+        11330
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "JUMP#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11334,
+        11362,
+        11335,
+        11333,
+        11332
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "JUMP#1",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11336,
+        11339,
+        11337,
+        11332,
+        11337
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11331,
+        11332,
+        11333,
+        11332,
+        11333
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#1",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11336,
+        11333,
+        11331,
+        11332,
+        11330
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#2",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11334,
+        11334,
+        11336,
+        11333,
+        11341
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MLAB#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11350,
+        11334,
+        11332,
+        11332,
+        11333
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MOV#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11334,
+        11332,
+        11331,
+        11345,
+        11338
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MSIZE#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11333,
+        11328,
+        11334,
+        11336,
+        11335
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MSIZE#1",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11331,
+        11332,
+        11343,
+        11334,
+        11334
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "NOOP#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11332,
+        11338,
+        11331,
+        11332,
+        11340
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PGETOFF#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11331,
+        11347,
+        11334,
+        11334,
+        11337
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PSETOFF#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11330,
+        11335,
+        11337,
+        11333,
+        11338
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PSETOFF#1",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11346,
+        11333,
+        11333,
+        11337,
+        11339
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11352,
+        11334,
+        11334,
+        11337,
+        11347
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#1",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11334,
+        11341,
+        11352,
+        11337,
+        11353
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#2",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11334,
+        11336,
+        11337,
+        11345,
+        11333
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11338,
+        11336,
+        11335,
+        11360,
+        11334
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#1",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11334,
+        11335,
+        11385,
+        11335,
+        11340
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#2",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11340,
+        11333,
+        11338,
+        11334,
+        11332
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#3",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11337,
+        11353,
+        11342,
+        11377,
+        11336
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#4",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11334,
+        11337,
+        11348,
+        11336,
+        11334
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#0",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11354,
+        11337,
+        11339,
+        11333,
+        11334
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#1",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11334,
+        11337,
+        11343,
+        11369,
+        11349
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#2",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11335,
+        11336,
+        11338,
+        11333,
+        11335
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#3",
+      "strategy": "Jazzer.js",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        11334,
+        11331,
+        11334,
+        11349,
+        11338
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "ALLOC#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10101,
+        10102,
+        10101,
+        10101,
+        10101
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "ALLOC#1",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10102,
+        10100,
+        10101,
+        10101,
+        10100
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10114,
+        10108,
+        10100,
+        10098,
+        10101
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#1",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10101,
+        10101,
+        10099,
+        10098,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BCALL#2",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10100,
+        10100,
+        10097,
+        10098,
+        10099
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BINOP#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10100,
+        10101,
+        10097,
+        10100,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BINOP#1",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10099,
+        10100,
+        10098,
+        10099,
+        10099
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BNZ#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10099,
+        10101,
+        10101,
+        10100,
+        10102
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BNZ#1",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10100,
+        10104,
+        10106,
+        10098,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10102,
+        10098,
+        10098,
+        10102,
+        10100
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#1",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10099,
+        10097,
+        10098,
+        10101,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#2",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10097,
+        10105,
+        10109,
+        10115,
+        10102
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "BRET#3",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10099,
+        10105,
+        10102,
+        10101,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "JUMP#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10101,
+        10098,
+        10097,
+        10097,
+        10101
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "JUMP#1",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10102,
+        10098,
+        10099,
+        10101,
+        10099
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10101,
+        10101,
+        10100,
+        10100,
+        10110
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#1",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10099,
+        10100,
+        10097,
+        10099,
+        10099
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "LOAD#2",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10100,
+        10101,
+        10099,
+        10100,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MLAB#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10099,
+        10100,
+        10099,
+        10100,
+        10100
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MOV#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10100,
+        10103,
+        10099,
+        10101,
+        10100
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MSIZE#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10098,
+        10102,
+        10102,
+        10099,
+        10101
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "MSIZE#1",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10098,
+        10098,
+        10099,
+        10103,
+        10101
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "NOOP#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 1,
+      "runs": 5,
+      "cappedMeanMs": 9716,
+      "searchMs": [
+        8582,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        8690,
+        10103,
+        10101,
+        10100,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PGETOFF#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10101,
+        10099,
+        10100,
+        10101,
+        10100
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PSETOFF#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10100,
+        10100,
+        10103,
+        10111,
+        10111
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "PSETOFF#1",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10108,
+        10099,
+        10099,
+        10102,
+        10098
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10101,
+        10097,
+        10098,
+        10100,
+        10102
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#1",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10107,
+        10105,
+        10101,
+        10101,
+        10100
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "STORE#2",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10104,
+        10100,
+        10101,
+        10098,
+        10100
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10098,
+        10099,
+        10100,
+        10099,
+        10099
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#1",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10098,
+        10099,
+        10100,
+        10100,
+        10102
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#2",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10100,
+        10099,
+        10099,
+        10099,
+        10101
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#3",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10108,
+        10106,
+        10097,
+        10100,
+        10100
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "UPGRADE#4",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10097,
+        10102,
+        10100,
+        10100,
+        10102
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#0",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10115,
+        10114,
+        10105,
+        10099,
+        10102
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#1",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10095,
+        10097,
+        10103,
+        10098,
+        10102
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#2",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10099,
+        10100,
+        10098,
+        10099,
+        10100
+      ]
+    },
+    {
+      "workload": "register",
+      "bug": "WRITE#3",
+      "strategy": "pure random",
+      "revealed": false,
+      "found": 0,
+      "runs": 5,
+      "cappedMeanMs": 10000,
+      "searchMs": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "wholeMs": [
+        10100,
+        10101,
+        10099,
+        10102,
+        10097
       ]
     },
     {
@@ -6147,11 +6147,11 @@
         null
       ],
       "wholeMs": [
-        10000,
-        10000,
-        10000,
-        10000,
-        10000
+        10095,
+        10097,
+        10096,
+        10099,
+        10099
       ]
     },
     {
@@ -6170,11 +6170,11 @@
         0
       ],
       "wholeMs": [
-        93,
-        90,
-        91,
         96,
-        92
+        96,
+        96,
+        97,
+        99
       ]
     },
     {
@@ -6184,20 +6184,20 @@
       "revealed": false,
       "found": 4,
       "runs": 5,
-      "cappedMeanMs": 3239,
+      "cappedMeanMs": 3251,
       "searchMs": [
-        857,
-        2292,
+        867,
+        2314,
         null,
-        1543,
+        1572,
         1501
       ],
       "wholeMs": [
-        954,
-        2388,
-        10094,
-        1639,
-        1604
+        964,
+        2413,
+        10097,
+        1668,
+        1597
       ]
     },
     {
@@ -6216,11 +6216,11 @@
         2
       ],
       "wholeMs": [
-        92,
-        93,
-        93,
-        91,
-        91
+        110,
+        109,
+        96,
+        100,
+        99
       ]
     },
     {
@@ -6230,20 +6230,20 @@
       "revealed": false,
       "found": 2,
       "runs": 5,
-      "cappedMeanMs": 8742,
+      "cappedMeanMs": 8709,
       "searchMs": [
-        7229,
+        7117,
         null,
         null,
-        6480,
+        6430,
         null
       ],
       "wholeMs": [
-        7546,
-        11321,
-        11324,
-        6801,
-        11342
+        7437,
+        11319,
+        11323,
+        6749,
+        11319
       ]
     },
     {
@@ -6253,20 +6253,20 @@
       "revealed": false,
       "found": 5,
       "runs": 5,
-      "cappedMeanMs": 1470,
+      "cappedMeanMs": 1428,
       "searchMs": [
         55,
-        6912,
-        118,
+        6715,
+        114,
         8,
-        257
+        248
       ],
       "wholeMs": [
-        375,
-        7225,
-        439,
-        325,
-        572
+        377,
+        7038,
+        437,
+        331,
+        568
       ]
     },
     {
@@ -6280,16 +6280,16 @@
       "searchMs": [
         2,
         2,
+        4,
         3,
-        3,
-        4
+        2
       ],
       "wholeMs": [
         2,
         2,
+        4,
         3,
-        3,
-        4
+        2
       ]
     }
   ]

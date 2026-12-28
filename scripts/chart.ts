@@ -41,7 +41,9 @@ type Total = { strategy: string; found: number; runs: number; bugs: number; foun
 
 // Each strategy's runs over every bug: how many found their bug, how many bugs any run found, the capped mean of search time over all its runs, a miss counting as the limit, and the mean search time over the runs that found it, and the mean whole-run time from spawn to exit over every run.
 // The chart draws the register machine's bugs, the discount's one bug being a single row of its own.
-const registerRows = results.rows.filter(({ workload }) => workload === 'register')
+// A bug a seed already fails was never searched by the seeded strategies, so it is left out for every strategy, and each run drawn is a search that ran.
+const revealed = new Set(results.rows.filter((row) => row.revealed).map(({ bug }) => bug))
+const registerRows = results.rows.filter(({ workload, bug }) => workload === 'register' && !revealed.has(bug))
 const totals: Total[] = [...Map.groupBy(registerRows, ({ strategy }) => strategy)].map(([strategy, rows]) => {
   const times = rows.flatMap(({ searchMs }) => searchMs)
   const foundTimes = times.filter((ms) => ms !== null)

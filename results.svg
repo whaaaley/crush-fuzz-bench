@@ -1,30 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 274" role="img" aria-label="Crush-fuzz compared with other bug finders. 5 seeds, 10 s each, 2026-12-11, Apple M2">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 274" role="img" aria-label="Crush-fuzz compared with other bug finders. 5 seeds, 10 s each, 2026-12-28, Apple M2">
 <style>.label, .value, .title, .heading { font: 13px ui-sans-serif, system-ui, sans-serif; fill: #6e7781 } .title { font-size: 14px; font-weight: 600 } .value { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px } .heading { font-weight: 600; fill: #8c959f } .section { font: 600 13px ui-sans-serif, system-ui, sans-serif; fill: #6e7781 } .theirs { fill: #8c959f; fill-opacity: 0.6 } .ours { fill: #2f81f7 }</style>
 <text x="0" y="16" class="title">Crush-fuzz compared with other bug finders</text>
-<text x="720" y="16" text-anchor="end" class="label">5 seeds, 10 s each, 2026-12-11, Apple M2</text>
+<text x="720" y="16" text-anchor="end" class="label">5 seeds, 10 s each, 2026-12-28, Apple M2</text>
 <rect x="0" y="29" width="12" height="12" rx="2" class="ours"/>
-<text x="18" y="40" class="label">crush-fuzz on crush 0.3.0-next.11</text>
-<rect x="273" y="29" width="12" height="12" rx="2" class="theirs"/>
-<text x="291" y="40" class="label">Jazzer.js 4.0.0, FuzzChick, hand-written and pure random</text>
-<text x="0" y="78" class="section">IFC register machine, 38 planted bugs</text>
-<text x="0" y="102" class="heading">Runs that found their bug, out of 190 (longer is better)</text>
+<text x="18" y="40" class="label">crush-fuzz on crush 0.3.15</text>
+<rect x="224" y="29" width="12" height="12" rx="2" class="theirs"/>
+<text x="242" y="40" class="label">Jazzer.js 4.0.0, FuzzChick, hand-written and pure random</text>
+<text x="0" y="78" class="section">IFC register machine, 36 planted bugs</text>
+<text x="0" y="102" class="heading">Runs that found their bug, out of 180 (longer is better)</text>
 <text x="0" y="121" class="label">crush-fuzz</text>
-<rect x="124" y="110" width="79.9" height="14" rx="3" class="ours"/>
-<text x="720" y="121" text-anchor="end" class="value">30</text>
+<rect x="124" y="110" width="61.8" height="14" rx="3" class="ours"/>
+<text x="720" y="121" text-anchor="end" class="value">22</text>
 <text x="0" y="143" class="label">hand-written</text>
-<rect x="124" y="132" width="479.4" height="14" rx="3" class="theirs"/>
-<text x="720" y="143" text-anchor="end" class="value">180</text>
+<rect x="124" y="132" width="477.9" height="14" rx="3" class="theirs"/>
+<text x="720" y="143" text-anchor="end" class="value">170</text>
 <text x="0" y="165" class="label">FuzzChick+seeds</text>
-<rect x="124" y="154" width="229.0" height="14" rx="3" class="theirs"/>
-<text x="720" y="165" text-anchor="end" class="value">86</text>
+<rect x="124" y="154" width="213.6" height="14" rx="3" class="theirs"/>
+<text x="720" y="165" text-anchor="end" class="value">76</text>
 <text x="0" y="187" class="label">FuzzChick</text>
-<rect x="124" y="176" width="159.8" height="14" rx="3" class="theirs"/>
-<text x="720" y="187" text-anchor="end" class="value">60</text>
+<rect x="124" y="176" width="143.4" height="14" rx="3" class="theirs"/>
+<text x="720" y="187" text-anchor="end" class="value">51</text>
 <text x="0" y="209" class="label">Jazzer.js+seeds</text>
-<rect x="124" y="198" width="106.5" height="14" rx="3" class="theirs"/>
-<text x="720" y="209" text-anchor="end" class="value">40</text>
-<text x="0" y="231" class="label">pure random</text>
+<rect x="124" y="198" width="92.8" height="14" rx="3" class="theirs"/>
+<text x="720" y="209" text-anchor="end" class="value">33</text>
+<text x="0" y="231" class="label">Jazzer.js</text>
 <text x="720" y="231" text-anchor="end" class="value">0</text>
-<text x="0" y="253" class="label">Jazzer.js</text>
+<text x="0" y="253" class="label">pure random</text>
 <text x="720" y="253" text-anchor="end" class="value">0</text>
 </svg>

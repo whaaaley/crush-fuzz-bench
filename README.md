@@ -4,7 +4,7 @@
 
 A bug finder tries many inputs on a program until one breaks a rule that should always hold.
 [Crush-fuzz](https://github.com/whaaaley/crush-fuzz) is one, and this benchmark gives it and the others the same bugs and the same time.
-Its main workload is the information-flow control (IFC) register machine from Hritcu et al., "Testing Noninterference, Quickly", with 38 planted bugs, and the chart shows, for each bug finder, how many of its runs over all those bugs found their bug.
+Its main workload is the information-flow control (IFC) register machine from Hritcu et al., "Testing Noninterference, Quickly", with 38 planted bugs, and the chart shows, for each bug finder, how many of its runs found their bug, over the 36 bugs that none of the starting inputs already fails.
 
 <img src="results.svg" width="100%" alt="Runs that found their bug per strategy, IFC register machine">
 
@@ -37,29 +37,29 @@ The chart in this README comes from 5 runs per bug at 10 seconds each, the defau
 
 ## Results
 
-These are the register machine's runs in `results.json`, measured on 2026-12-11 on a MacBook with an Apple M2, with crush 0.3.0-next.11, Jazzer.js 4.0.0, 5 random seeds per bug and a limit of 10 seconds per run.
+These are the register machine's runs in `results.json`, measured on 2026-12-28 on a MacBook with an Apple M2, with crush 0.3.15, Jazzer.js 4.0.0, 5 random seeds per bug and a limit of 10 seconds per run.
 All times are in seconds, and [Measures](#measures) says what each column means.
-Pure random was not run this time: it found nothing in earlier runs, so each of its rows is filled in as a miss at the limit.
+The table and the chart leave out 2 of the 38 bugs, `NOOP#0` and `STORE#1`: one of the seeds already fails each, so the strategies that start from the seeds had nothing to search for.
 
 | Bug finder      | Runs that found their bug | Bugs found | Capped mean | Search mean | Whole-run mean |
 | --------------- | ------------------------: | ---------: | ----------: | ----------: | -------------: |
-| crush-fuzz      |                 30 of 190 |   12 of 38 |        9.40 |        6.22 |           9.40 |
-| hand-written    |                180 of 190 |   36 of 38 |        0.56 |        0.04 |           0.66 |
-| FuzzChick+seeds |                 86 of 190 |   19 of 38 |        6.16 |        1.51 |           6.25 |
-| FuzzChick       |                 60 of 190 |   20 of 38 |        7.35 |        1.61 |           7.45 |
-| Jazzer.js+seeds |                 40 of 190 |    9 of 38 |        8.33 |        2.08 |           9.44 |
-| pure random     |                  0 of 190 |    0 of 38 |       10.00 |        none |          10.00 |
-| Jazzer.js       |                  0 of 190 |    0 of 38 |       10.00 |        none |          11.34 |
+| crush-fuzz      |                 22 of 180 |    9 of 36 |        9.87 |        8.95 |           9.87 |
+| hand-written    |                170 of 180 |   34 of 36 |        0.59 |        0.04 |           0.69 |
+| FuzzChick+seeds |                 76 of 180 |   17 of 36 |        6.50 |        1.70 |           6.60 |
+| FuzzChick       |                 51 of 180 |   18 of 36 |        7.60 |        1.54 |           7.70 |
+| Jazzer.js+seeds |                 33 of 180 |    9 of 36 |        8.60 |        2.37 |           9.76 |
+| Jazzer.js       |                  0 of 180 |    0 of 36 |       10.00 |        none |          11.34 |
+| pure random     |                  0 of 180 |    0 of 36 |       10.00 |        none |          10.10 |
 
 ## Takeaways
 
 These follow from [Results](#results) and, for the discount workload, from its rows in `results.json`:
 
 - The paper's hand-written generator finds nearly every register machine bug, far more than any general search, since it builds indistinguishable pairs by construction.
-- FuzzChick, with or without the seeds, finds a register machine bug in two to three times as many runs as crush-fuzz, so mutating whole states still beats crush-fuzz's field-by-field edits on that machine.
-- Crush-fuzz finds a few more register machine bugs than Jazzer.js started from the seeds, though fewer of its runs find one.
-- Jazzer.js from an empty corpus finds no register machine bug, and pure random is recorded as finding none, as [Strategies](#strategies) explains.
-- On the discount workload every strategy started from the seeds finds the bug in every run, crush-fuzz within milliseconds, while Jazzer.js from the seeds takes over a second, FuzzChick without the seeds misses one run, and Jazzer.js from an empty corpus finds it in only two.
+- FuzzChick, with or without the seeds, finds a register machine bug in 2.3 to 3.5 times as many runs as crush-fuzz, so mutating whole states still beats crush-fuzz's field-by-field edits on that machine.
+- Crush-fuzz and Jazzer.js started from the seeds each find 9 of the register machine's bugs, and fewer of crush-fuzz's runs find one.
+- Pure random and Jazzer.js from an empty corpus find none of these 36 bugs. Pure random found `NOOP#0`, one of the two left out, in one run of five.
+- On the discount workload every strategy started from the seeds finds the bug in every run, crush-fuzz within milliseconds, while Jazzer.js from the seeds takes 1.4 seconds on average. FuzzChick without the seeds misses one run of five, Jazzer.js from an empty corpus finds it in only two, and pure random in none.
 
 ## Workload
 
@@ -72,7 +72,7 @@ Each bug weakens one rule of the table in one way, as `bugsOf(defaultTable)` der
 
 The seeds every seeded strategy starts from are the inputs of the workload's tests, in `workload/src/holds.cases.ts`.
 Each case was written by hand, with its expected verdict worked out from the machine's rules, and is kept only while crush's record shows it catches a change no other test catches.
-A bug that one of those inputs already fails is found by the tests rather than by a search, so every seeded strategy counts it as found at time zero.
+A bug that one of those inputs already fails is found by the tests rather than by a search, so `results.json` marks it `revealed` for every seeded strategy and gives it as found at time zero, without a run. The chart and the table in [Results](#results) leave such a bug out for every strategy, so each run they count is a search that ran.
 
 ### Discount
 
