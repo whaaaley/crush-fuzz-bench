@@ -44,6 +44,19 @@ describe('All Measures Tests', () => {
     it('refuses a find that fails the correct rules', () => {
       expect(() => checkedOf(ranTo(10), 1, limitMs, failsUnder(1, -1))).toThrow('a counterexample for bug 1 fails the correct rules')
     })
+
+    it('checks the counterexample itself, under its bug and under the correct rules', () => {
+      const asked: [number, unknown][] = []
+      const fails: Fails = (bug, input) => {
+        asked.push([bug, input])
+        return bug === 1
+      }
+      checkedOf(ranTo(10), 1, limitMs, fails)
+      expect(asked).toEqual([
+        [1, 'input'],
+        [-1, 'input'],
+      ])
+    })
   })
 
   describe('rowOf', () => {

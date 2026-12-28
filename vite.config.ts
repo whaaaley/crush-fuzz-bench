@@ -20,5 +20,8 @@ export default defineConfig({
       { files: ['src/strategies/crush-fuzz.config.ts'], rules: { 'typescript/no-unsafe-call': 'off', 'typescript/no-unsafe-return': 'off' } },
     ],
   },
-  test: { include: ['src/**/*.test.ts'] },
+  test: {
+    include: ['src/**/*.test.ts'],
+    coverage: { provider: 'istanbul', include: ['src/**/*.ts'], reporter: ['text-summary', 'lcov'] },
+  },
 })

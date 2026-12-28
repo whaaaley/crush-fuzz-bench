@@ -116,7 +116,7 @@ why = "the bench runs bug finders per bug and seed against a time limit and char
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
 
-[[files."src/bench.ts".db8b778ded6d]]
+[[files."src/bench.ts".1917d9bacd2c]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
@@ -131,7 +131,7 @@ why = "the bench runs bug finders per bug and seed against a time limit and char
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
 
-[[files."src/bench.ts".f0933ca5f4b3]]
+[[files."src/bench.ts".cb2bea0316ce]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
@@ -142,7 +142,7 @@ verdict = "project"
 behavior = "how the bench runs bug finders and charts their finds"
 [files."src/results.ts"]
 
-[[files."src/results.ts".020c118c088a]]
+[[files."src/results.ts".3b5cc45fa87c]]
 why = "the bench runs bug finders per bug and seed against a time limit and charts finds, not whole-run timings of two tools"
 verdict = "project"
 behavior = "what results.json holds"

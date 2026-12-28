@@ -130,7 +130,8 @@ The table in [Results](#results) gives these figures for each strategy, and the 
 
 The benchmark's own tests are beside its code in `src/`, and the workload's are in `workload/src/`. Each command runs from the repository root:
 
-- `vp test --run`: the benchmark's tests.
+- `scripts/check test`: the benchmark's tests.
+- `scripts/check cov`: the same tests with their coverage of everything in `src/`. The files that start other programs, such as `src/bench.ts`, run only in the benchmark itself, so they show as not covered.
 - `vp run typecheck`: types, with `tsc`.
 - `vp run check`: formatting and lint together, through `vp check`.
 
